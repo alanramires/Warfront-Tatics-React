@@ -1,0 +1,30 @@
+.hex {
+    width: 52px;
+    height: 60px;
+    background: #4d4d4d;
+    color: white;
+    text-align: center;
+    line-height: 60px;
+    position: absolute;
+    z-index: 1;
+    clip-path: polygon(
+      50% 0%,
+      100% 25%,
+      100% 75%,
+      50% 100%,
+      0% 75%,
+      0% 25%
+    );
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .hex:hover {
+    background: #888;
+  }
+  
+  .hex.alcance {
+    outline: 3px solid cyan;
+    box-shadow: 0 0 8px cyan;
+  }
+  

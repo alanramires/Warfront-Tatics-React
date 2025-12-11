@@ -1,0 +1,157 @@
+[
+    {
+        "id": 1,
+        "nome": "Montanha",
+		"tipo": "montanha",
+        "dominio": "superfície",
+        "bloqueiaVisaoHex": 2,
+        "centroDoHex": "superfície",
+        "movimento": 1,
+        "imagem": "montanha.png",
+        "unidades_permitidas": [
+            "soldado",
+            "bazuqueiro",
+            "apc",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Favorável",
+            "fd_bonus": 2,
+            "pontos": 3
+        },
+        "especial": "Consome todo o movimento de veículos para entrar e andar de um pro outro"
+    },
+    {
+        "id": 2,
+        "nome": "Floresta",
+		"tipo": "floresta",
+        "dominio": "superfície",
+        "bloqueiaVisaoHex": 2,
+        "centroDoHex": "superfície",
+        "movimento": 1,
+        "imagem": "floresta.png",
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Melhorado",
+            "fd_bonus": 1,
+            "pontos": 2
+        },
+        "especial":""
+    },
+    {
+        "id": 3,
+        "nome": "Campo Aberto",
+		"tipo": "terra",
+        "dominio": "superfície",
+        "centroDoHex": "superfície",
+        "movimento": 0,
+        "imagem": "terra.png",
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Padrão",
+            "fd_bonus": 0,
+            "pontos": 1
+        },
+        "especial":""
+    },
+    {
+        "id": 4,
+        "nome": "Mar",
+		"tipo": "mar",
+        "dominio": "marinho",
+        "centroDoHex": "marinho",
+        "movimento": 0,
+        "imagem": "mar.png",
+        "unidades_permitidas": [
+            "marinha",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Padrão",
+            "fd_bonus": 0,
+            "pontos": 1
+        },
+        "especial":""
+    },
+    {
+        "id": 5,
+        "nome": "Estrada",
+		"tipo": "estrada",
+        "dominio": "superfície",
+        "centroDoHex": "superfície",
+        "movimento": 0,
+        "imagem": "estrada.png",
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Desfavorável",
+            "fd_bonus": -1,
+            "pontos": 0
+        },
+        "especial":""
+    },
+    {
+        "id": 6,
+        "nome": "Praia",
+		"tipo": "praia",
+        "dominio": "marinho",
+        "centroDoHex": "marinho",
+        "movimento": 0,
+        "imagem": "praia.png",
+        "unidades_permitidas": [
+            "marinha",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Desfavorável",
+            "fd_bonus": -1,
+            "pontos": 0
+        },
+        "especial":"Unidades Navais precisam estar em tiles de praia para iniciar desembarque"
+    },
+    {
+        "id": 7,
+        "nome": "Planície",
+		"tipo": "planicie",
+        "dominio": "superfície",
+        "centroDoHex": "superfície",
+        "movimento": 0,
+        "imagem": "planicie.png",
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Padrão",
+            "fd_bonus": 0,
+            "pontos": 1
+        },
+        "especial":""
+    },
+    {
+        "id": 8,
+        "nome": "Espaço Aéreo",
+		"tipo": "ar",
+        "dominio": "ar",
+        "centroDoHex": "ar",
+        "movimento": 0,
+        "imagem": "default.png",
+        "unidades_permitidas": [
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Padrão",
+            "fd_bonus": 0,
+            "pontos": 1
+        },
+        "especial":"Apenas para facilitar cáculos e validações de armas, não entra em campo"
+    }
+]

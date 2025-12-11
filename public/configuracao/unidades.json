@@ -1,0 +1,973 @@
+[
+    {
+        "id": 0,
+        "nome": "Dummy Unit",
+        "apelido": [{"verde":"verdinho"},{"azul":"azulzinho"},{"amarelo":"amarelinho"},{"vermelho":"vermelinho"}],
+        "imagem": "porta_avioes.png",        
+        "skins" :[{"verde":"verdinho.png"},{"azul":"azulzinho.png"},{"amarelo":"amarelinho.png"},{"vermelho":"vermelinho.png"}],   
+        "tropas": 10,
+        "limiteDeUnidades":4,
+        "especial": "Não entra em campo, serve para listar todas as propriedades e unificar o modelo",
+        "tipo": "espacial",
+        "pacote":"default",
+        "categoria": "navio",
+        "função": "transporte",
+        "função_secundária":"anti aérea",
+        "blindagem": "media",
+        "fd_base": 14,   
+        "dominios": ["superfície","ar","marinho"],
+        "restricoes_terreno": ["montanha","praia","mar"],
+        "custo": 20000,
+        "movimento": 9,
+        "custoCombustivelPorMovimento": 10,
+        "combustivel": 10,
+        "combustivelPorRodada":5,        
+        "stealth": true,
+        "visão": 30,
+        "qtdVezesEmbarque": 1,
+        "movimentoEnquantoNaoEmbarcado": 1,
+        "ativaMovimentoTotalAposDesembarque": true,
+        "podeReabastecer":false,
+        "podeRearmar": false,
+        "podeReparar": false,
+        "carrega_armas": true,  
+        "armas": [
+            {
+                "idArma": 15,
+                "nome": "Spartan",
+                "tipo": "P",
+                "municao": 6
+            }
+        ],
+        "transportador": true,
+        "vagasMaximas": 2,
+        "vagasTipo": [
+            {"categoria":"avião"},
+            {"categoria":"caça"},
+            {"categoria":"helicóptero", "função":"combatente"}
+        ],
+        "vagasRestrições": [
+            {"categoria":"helicóptero","função": "transporte"}
+        ],
+         "embarqueLiberadoSeTransportadorEm": {  
+            "construcoes": ["Porto Naval"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["marinho"]
+        },
+        "desembarqueLiberadoSeTransportadorEm": { 
+            "construcoes": ["Porto Naval"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["marinho"]
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "limiteReparosPorUnidadePorRodada": 2,
+        "alcanceSuprimento": 0,
+        "alvoSuprimento": [{"tipo": "aeronáutica"}],
+        "excecoes": [],
+        "fornece": ["reabastecimento","rearmamento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": 500,
+            "caixa": 50,
+            "pecas": 50
+        },
+        "podeTransferirSuprimentos": true,    
+        "suprrimentosTransferiveis": ["galoes","caixas","pecas"],
+        "estoqueTransferencia": {
+            "galoesTransferiveis": 500,
+            "caixasTransferiveis": 50,
+            "pecasTransferiveis": 50
+        }
+    },
+    {
+        "id": 1,
+        "nome": "Soldado",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "infantaria",
+        "função": "combatente",
+        "função_secundária":"Capturar Construções",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": [],
+        "custo": 1000,
+        "movimento": 3,
+        "combustivel": 99,
+        "combustivelPorRodada":0,
+        "fd_base": 8,       
+        "especial": "Unidade básica de infantaria equipado com Rifle, responsável por captura de construções inimigas. ",
+        "imagem": "soldado.png",       
+        "skins" :[],
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 1,
+                "nome": "Rifle",
+                "tipo": "P",               
+                "municao": 9
+            }
+        ]
+    },
+    {
+        "id": 2,
+        "nome": "Bazuqueiro",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "infantaria",
+        "função": "combatente",
+        "função_secundária": "Capturar Construções",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": [],
+        "custo": 2000,
+        "movimento": 2,
+        "combustivel": 70,
+        "combustivelPorRodada":0,
+        "fd_base": 10,        
+        "especial": "Unidade defensiva basica equipada com bazuca e projéteis anti-aéreos leves. Tambem captura construções",
+        "imagem": "bazuqueiro.png",     
+        "skins" :[],   
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 19,
+                "nome": "LAW",
+                "tipo": "P",
+                "municao": 3
+            },
+            {
+                "idArma": 17,
+                "nome": "Stinger",
+                "tipo": "P",
+                "municao": 3
+            }
+        ]
+    },
+    {
+        "id": 3,
+        "nome": "Tanque B",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "combatente",
+        "função_secundária": "anti veículo",
+        "blindagem": "media",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 5200,
+        "movimento": 4,
+        "combustivel": 32,
+        "combustivelPorRodada":0,
+        "fd_base": 14,     
+        "especial": "Veículo blindado de combate, ideal anti-veículo",
+        "imagem": "tanque_b.png",    
+        "skins" :[],    
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 6,
+                "nome": "Canhão 100mm",
+                "tipo": "P",
+                "municao": 4
+            },
+            {
+                "idArma": 2,
+                "nome": "Roof Gun",
+                "tipo": "P",
+                "municao": 6
+            }
+        ]
+    },
+    {
+        "id": 4,
+        "nome": "Tanque A",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "interceptador",
+        "função_secundária": "Blitzkrieg, guerra relampago",
+        "blindagem": "pesada",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 18000,
+        "movimento": 6,
+        "combustivel": 70,
+        "combustivelPorRodada":0,
+        "fd_base": 15,       
+        "especial": "Veículo blindado de combate rápido, anti-veículo, ideal para guerra relampago ou para surpreender linhas de artilharia",
+        "imagem": "tanque_a.png",     
+        "skins" :[],   
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 7,
+                "nome": "Canhão 105mm",
+                "tipo": "P",
+                "municao": 6
+            },
+            {
+                "idArma": 2,
+                "nome": "Roof Gun",
+                "tipo": "P",
+                "municao": 9
+            }
+        ]
+    },
+    {
+        "id": 5,
+        "nome": "Tanque Z",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "combatente",
+        "função_secundária":"superioridade terrestre",
+        "blindagem": "pesada",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 28000,
+        "movimento": 4,
+        "combustivel": 80,
+        "combustivelPorRodada":0,
+        "fd_base": 17,       
+        "especial": "blindado pesado capaz de atirar a distancia estando parado, resistente contra praticamente tudo, um tanque campeão, porem lento.",
+        "imagem": "tanque_z.png", 
+        "skins" :[],    
+        "carrega_armas": true,   
+        "armas": [
+            {
+                "idArma": 8,
+                "nome": "Canhão 110mm",
+                "tipo": "P",
+                "municao": 9
+            },
+            {
+                "idArma": 2,
+                "nome": "Roof Gun",
+                "tipo": "P",
+                "municao": 9
+            }
+        ]
+    },
+    {
+        "id": 6,
+        "nome": "Obus Leve",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "artilheiro",
+        "função_secundária":"anti veículo",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 6200,
+        "movimento": 5,
+        "combustivel": 30,
+        "combustivelPorRodada":0,
+        "fd_base": 11,      
+        "especial":"blindado artilheiro de curto alcance projetado para atacar outros blindados e veículos a distancia com relativa eficiencia",
+        "imagem": "obus_leve.png",    
+        "skins" :[],    
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 9,
+                "nome": "Projétil 115mm",
+                "tipo": "P",
+                "municao": 4
+            }
+        ]
+    },
+    {
+        "id": 7,
+        "nome": "Obus Médio",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "artilheiro",
+        "função_secundária" :"anti veículo",
+        "blindagem": "media",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 14500,
+        "movimento": 4,
+        "combustivel": 50,
+        "combustivelPorRodada":0,
+        "fd_base": 14,    
+        "especial":"blindado artilheiro de longo alcance projetado para atacar outros blindados e veículos a distancia com boa eficiencia",
+        "imagem": "obus_medio.png",        
+        "skins" :[],
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 10,
+                "nome": "Projétil 150mm",
+                "tipo": "P",
+                "municao": 6
+            }
+        ]
+    },
+    {
+        "id": 8,
+        "nome": "Obus Pesado",
+        "tropas": 10,
+        "limiteDeUnidades":4,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "artilheiro",
+        "função_secundária":"anti veículo",
+        "blindagem": "pesada",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 25000,
+        "movimento": 1,
+        "combustivel": 10,
+        "custoCombustivelPorMovimento": 10,
+        "combustivelPorRodada":0,
+        "fd_base": 15,     
+        "especial":"blindado artilheiro de longo alcance pesado projetado para atacar outros blindados e veículos e ser o destruidor final. Como apenas move 1 casa, depende de caminhão de suprimentos para continuar andando. Pode ser embarcado em um caminhão de suprimentos para ser levado a distancia",   
+        "imagem": "obus_pesado.png",   
+        "skins" :[],     
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 11,
+                "nome": "Projétil 155mm",
+                "tipo": "P",
+                "municao": 3
+            }
+        ]
+    },
+    {
+        "id": 9,
+        "nome": "SAM",
+        "tropas": 10,
+        "limiteDeUnidades":4,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "artilheiro",
+        "função_secundária":"anti aérea",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 12000,
+        "movimento": 4,
+        "combustivel": 40,
+        "combustivelPorRodada":0,
+        "fd_base": 11,      
+        "especial":"blindado artilheiro anti-aéreo de médio alcance",
+        "imagem": "sam.png",  
+        "skins" :[],    
+        "carrega_armas": true,  
+        "armas": [
+            {
+                "idArma": 15,
+                "nome": "Spartan",
+                "tipo": "P",
+                "municao": 6
+            }
+        ]
+    },
+    {
+        "id": 10,
+        "nome": "AAA",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "blindado",
+        "função": "artilheiro",
+        "função_secundária":"anti aérea",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 5500,
+        "movimento": 5,
+        "combustivel": 50,
+        "combustivelPorRodada":0,
+        "fd_base": 10,     
+        "especial":"blindado artilheiro anti-aéreo feito para atacar unidades diretamente. Pode não sobreviver a um encontro contra bombardeiros, mas com certeza destruirá quase todos eles.",
+        "imagem": "aaa.png",    
+        "skins" :[], 
+        "carrega_armas": true,   
+        "armas": [
+            {
+                "idArma": 14,
+                "nome": "Auto Gun",
+                "tipo": "P",
+                "municao": 5
+            }
+        ]
+    },
+    {
+        "id": 11,
+        "nome": "Lança Foguetes",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "veículo",
+        "função": "artilheiro",
+        "função_secundária":"anti infantaria",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 6200,
+        "movimento": 4,
+        "combustivel": 50,
+        "combustivelPorRodada":0,
+        "fd_base": 11,      
+        "especial":"veiculo artilheiro lançador de foguetes anti tropa, não foi feito para atacar blindados",
+        "imagem": "lanca_foguetes.png",     
+        "skins" :[],   
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 12,
+                "nome": "Rockets",
+                "tipo": "P",
+                "municao": 4
+            }
+        ]
+    },
+    {
+        "id": 12,
+        "nome": "APC",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "veículo",
+        "função": "transporte",
+        "função_secundária":"infantaria",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": [],
+        "custo": 4200,
+        "movimento": 6,
+        "combustivel": 70,
+        "combustivelPorRodada":0,
+        "fd_base": 11,     
+        "especial": "Veiculo blindado transportador armado de tropas, consegue andar em Montanhas",
+        "imagem": "apc.png",     
+        "skins" :[],      
+        "carrega_armas": true,        
+        "armas": [
+            {
+                "idArma": 2,
+                "nome": "Roof Gun",
+                "tipo": "P",
+                "municao": 9
+            }
+        ],
+        "transportador": true,     
+        "vagasMaximas": 1,
+        "vagasTipo": [
+            {"categoria":"infantaria"}
+        ],        
+         "embarqueLiberadoSeTransportadorEm": {  
+            "construcoes": ["qualquer"],
+            "terrenos_categoria": ["Favorável","Melhorado","Padrão","Desfavorável"],
+            "dominios": ["superfície"]
+        },
+        "desembarqueLiberadoSeTransportadorEm": { 
+            "construcoes": ["qualquer"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["superfície"]
+        }
+    },
+    {
+        "id": 13,
+        "nome": "Suprimentos",
+        "tropas": 10,
+        "tipo": "exército",
+        "pacote":"default",
+        "categoria": "veículo",
+        "função": "apoio",
+        "função_secundária": "transporte",
+        "blindagem": "leve",
+        "dominios": ["superfície"],
+        "restricoes_terreno": ["montanha"],
+        "custo": 3500,
+        "movimento": 5,
+        "combustivel": 60,
+        "combustivelPorRodada":0,
+        "fd_base": 10,     
+        "imagem": "caminhao.png",       
+        "skins" :[], 
+        "carrega_armas": false,
+        "armas": [],
+        "especial": "reabastece e rearma unidades próximas, transporta artilheiros pesados Pesado",
+        "transportador": true,    
+        "vagasMaximas": 1,
+        "vagasTipo": [
+            {"categoria":"blindado","blindagem":"pesada","função":"artilheiro"}
+        ],
+         "embarqueLiberadoSeTransportadorEm": {  
+            "construcoes": ["qualquer"],
+            "terrenos_categoria": ["Padrão","Desfavorável"],
+            "dominios": ["superfície"]
+        },
+        "desembarqueLiberadoSeTransportadorEm": { 
+            "construcoes": ["qualquer"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["superfície"]
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "limiteReparosPorUnidadePorRodada": 2,
+        "alvoSuprimento": [{"tipo":"exército"}],
+        "excecoes": [],
+        "fornece": ["reabastecimento", "rearmamento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": 50,
+            "caixas": 24,
+            "pecas": 10
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"marinha"},{"tipo":"exército"}]       
+    },
+    {
+        "id": 14,
+        "nome": "Caça B",
+        "tropas": 10,
+        "tipo": "aeronáutica",
+        "pacote":"default",
+        "categoria": "caça",
+        "função": "interceptador",
+        "função_secundária":"anti helicópteros",
+        "blindagem": "leve",
+        "dominios": ["ar"],
+        "restricoes_terreno": [],
+        "custo": 16000,
+        "movimento": 8,
+        "combustivel": 70,
+        "combustivelPorRodada":5,
+        "fd_base": 11,      
+        "especial": "caça leve interceptador de helicopteros",
+        "imagem": "caca_b.png",     
+        "skins" :[],   
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 16,
+                "nome": "Seeker",
+                "tipo": "P",
+                "municao": 4
+            },
+            {
+                "idArma": 3,
+                "nome": "Tracer Gun",
+                "tipo": "S",
+                "municao": 6
+            }
+        ]
+    },
+    {
+        "id": 15,
+        "nome": "Caça A",
+        "tropas": 10,
+        "tipo": "aeronáutica",
+        "pacote":"default",
+        "categoria": "caça",
+        "função": "superioridade aérea",
+        "função_secundária":"anti bombardeiro",
+        "blindagem": "leve",
+        "dominios": ["ar"],
+        "restricoes_terreno": [],
+        "custo": 26000,
+        "movimento": 9,
+        "combustivel": 80,
+        "combustivelPorRodada":5,
+        "fd_base": 10,        
+        "especial": "caça de superioridade aérea, imbativel em dogfight",
+        "imagem": "caca_a.png",      
+        "skins" :[],  
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 16,
+                "nome": "Seeker",
+                "tipo": "P",
+                "municao": 5
+            },
+            {
+                "idArma": 3,
+                "nome": "Tracer Gun",
+                "tipo": "S",
+                "municao": 8
+            }
+        ]
+    },
+    {
+        "id": 16,
+        "nome": "Bombardeiro",
+        "tropas": 10,
+        "limiteDeUnidades":4,
+        "tipo": "aeronáutica",
+        "pacote":"default",
+        "categoria": "avião",
+        "função": "combatente",
+        "função_secundária":"anti navio",
+        "blindagem": "media",
+        "dominios": ["ar"],
+        "restricoes_terreno": [],
+        "custo": 28000,
+        "movimento": 7,
+        "combustivel": 90,
+        "combustivelPorRodada":5,
+        "fd_base": 13,
+        "especial": "avião para bombardeiro pesado, arrasa quarteirão, pode embarcar ICBMS",
+        "imagem": "bombardeiro.png",    
+        "skins" :[],    
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 20,
+                "nome": "Tow II",
+                "tipo": "P",
+                "municao": 6
+            }
+        ]
+    },
+    {
+        "id": 17,
+        "nome": "Apache",
+        "tropas": 10,
+        "tipo": "aeronáutica",
+        "pacote":"default",
+        "categoria": "helicóptero",
+        "função": "combatente",
+        "função_secundária":"anti veículo",
+        "blindagem": "pesada",
+        "dominios": ["ar"],
+        "restricoes_terreno": [],
+        "custo": 7500,
+        "movimento": 5,
+        "combustivel": 70,
+        "combustivelPorRodada":5,
+        "fd_base": 16,
+        "especial": "helicóptero padrão de ataque, seus foguetes aniquilam veiculos e tem uma boa eficiencia contra blindados",
+        "imagem": "apache.png",       
+        "skins" :[], 
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 12,
+                "nome": "Rockets",
+                "tipo": "P",
+                "municao": 4
+            },
+            {
+                "idArma": 5,
+                "nome": "M60 Gun",
+                "tipo": "S",
+                "municao": 8
+            }
+        ]
+    },
+    {
+        "id": 18,
+        "nome": "Chinook",
+        "tropas": 10,
+        "tipo": "aeronáutica",
+        "pacote":"default",
+        "categoria": "helicóptero",
+        "função": "transporte",
+        "função_secundária":"infantaria",
+        "blindagem": "pesada",
+        "dominios": ["ar"],
+        "restricoes_terreno": [],
+        "custo": 4000,
+        "movimento": 6,
+        "combustivel": 60,
+        "combustivelPorRodada":5,
+        "fd_base": 15,     
+        "especial":"helicóptero bi-rotor capaz de transportar tropas em velocidade, é mais rápido que o apache e isso lhe fornece uma sobrevida extra",
+        "imagem": "chinook.png",   
+        "skins" :[],      
+        "carrega_armas": true,       
+        "armas": [
+            {
+                "idArma": 5,
+                "nome": "M60 Gun",
+                "tipo": "P",
+                "municao": 8
+            }
+        ],
+        "transportador": true,
+        "vagasMaximas": 2,
+        "vagasTipo": [
+            {"categoria":"infantaria"}
+        ],
+        "embarqueLiberadoSeTransportadorEm": {  
+            "construcoes": ["qualquer"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["superfície"]
+        },
+        "desembarqueLiberadoSeTransportadorEm": { 
+            "construcoes": ["qualquer"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["superfície"]
+        }
+    },
+    {
+        "id": 19,
+        "nome": "Destroyer",
+        "tropas": 10,
+        "limiteDeUnidades":4,
+        "tipo": "marinha",
+        "pacote":"default",
+        "categoria": "navio",
+        "função": "artilheiro",
+        "função_secundária":"bombardeiro",
+        "blindagem": "pesada",
+        "dominios": ["marinho"],
+        "restricoes_terreno": [],
+        "custo": 35000,
+        "movimento": 5,
+        "combustivel": 90,
+        "combustivelPorRodada":0,
+        "fd_base": 15,       
+        "especial": "o rei dos mares, ataca tanto superficie quanto aérea, vulneravél em seu ponto cego",
+        "imagem": "destroyer.png",   
+        "skins" :[],     
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 13,
+                "nome": "Cruise",
+                "tipo": "P",
+                "municao": 6
+            }           
+        ]
+    },
+    {
+        "id": 20,
+        "nome": "Porta Aviões",
+        "apelido": [{"verde":"NAe São Paulo"},{"azul":"USS Gerald R. Ford"},{"amarelo":"Liaoning (CV-16)"},{"vermelho":"Admiral Kuznetsov"}],
+        "tropas": 10,
+        "limiteDeUnidades":4,
+        "tipo": "marinha",
+        "pacote":"default",
+        "categoria": "navio",
+        "função": "transporte",
+        "função_secundária":"anti aérea",
+        "blindagem": "media",
+        "dominios": ["marinho"],
+        "restricoes_terreno": [],
+        "custo": 20000,
+        "movimento": 5,
+        "combustivel": 90,
+        "combustivelPorRodada":0,
+        "fd_base": 14,      
+        "especial": "navio transportador de aviões, caças e helicópteros que não sejam transportadores, tem defesas anti-aereas, fornece reparos, abastecimento e re-armamento de forma limitada",
+        "imagem": "porta_avioes.png",        
+        "skins" :[],      
+        "carrega_armas": true,  
+        "armas": [
+            {
+                "idArma": 15,
+                "nome": "Spartan",
+                "tipo": "P",
+                "municao": 6
+            }
+        ],
+        "transportador": true,
+        "vagasMaximas": 2,
+        "vagasTipo": [
+            {"categoria":"avião"},
+            {"categoria":"caça"},
+            {"categoria":"helicóptero", "função":"combatente"}
+        ],
+        "vagasRestrições": [
+            {"categoria":"helicóptero","função": "transporte"}
+        ],
+         "embarqueLiberadoSeTransportadorEm": {  
+            "construcoes": ["Porto Naval"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["marinho"]
+        },
+        "desembarqueLiberadoSeTransportadorEm": { 
+            "construcoes": ["Porto Naval"],
+            "terrenos_categoria": ["Padrão", "Desfavorável"],
+            "dominios": ["marinho"]
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 0,
+        "limiteReparosPorUnidadePorRodada": 2,
+        "alvoSuprimento": [{"tipo": "aeronáutica"}],
+        "excecoes": [],
+        "fornece": ["reabastecimento","rearmamento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": 500,
+            "caixas": 50,
+            "pecas": 50
+        },
+        "podeTransferirSuprimentos": false    
+    },
+    {
+        "id": 21,
+        "nome": "Fragata",
+        "tropas": 10,
+        "tipo": "marinha",
+        "pacote":"default",
+        "categoria": "navio",
+        "função": "combatente",
+        "função_secundária":"anti aérea",
+        "blindagem": "pesada",
+        "dominios": ["marinho"],
+        "restricoes_terreno": [],
+        "custo": 16500,
+        "movimento": 5,
+        "combustivel": 90,
+        "combustivelPorRodada":0,
+        "fd_base": 15,       
+        "especial":"navio que transporta qualquer unidade do exército mesmo que seja transportador, é praticamente uma AAA leve no mar",
+        "imagem": "fragata.png",    
+        "skins" :[],   
+        "carrega_armas": true,         
+        "armas": [
+            {
+                "idArma": 4,
+                "nome": "Deck Gun",
+                "tipo": "P",
+                "municao": 9
+            }
+        ],
+        "transportador": true,
+        "vagasMaximas": 2,
+        "vagasTipo": [
+            {"categoria":"infantaria"},
+            {"categoria":"blindado"},
+            {"categoria":"veículo"}
+        ],
+         "vagasRestrições": [
+            {"categoria":"blindado","blindagem":"pesada","função":"artilheiro"}
+        ],
+         "embarqueLiberadoSeTransportadorEm": {  
+            "construcoes": ["Porto Naval"],
+            "terrenos_categoria": ["Desfavorável"],
+            "dominios": ["marinho"]
+        },
+        "desembarqueLiberadoSeTransportadorEm": { 
+            "construcoes": ["Porto Naval"],
+            "terrenos_categoria": ["Desfavorável"],
+            "dominios": ["marinho"]
+        }
+    },
+    {
+        "id": 22,
+        "nome": "Submarino",
+        "tropas": 10,
+        "limiteDeUnidades":6,
+        "tipo": "marinha",
+        "pacote":"default",
+        "categoria": "submarino",
+        "função": "combatente",
+        "função_secundária":"anti navio",
+        "blindagem": "leve",
+        "dominios": ["marinho"],
+        "restricoes_terreno": [],
+        "custo": 24000,
+        "movimento": 4,
+        "combustivel": 90,
+        "combustivelPorRodada":0,
+        "fd_base": 10,        
+        "especial": "caçador submerso anti-navio furtivo. Apenas outros submarinos ou Destroyers podem para-lo uma vez exposto",
+        "stealth": true,
+        "imagem": "submarino.png",        
+        "skins" :[],
+        "carrega_armas": true,
+        "armas": [
+            {
+                "idArma": 18,
+                "nome": "Torpedo",
+                "tipo": "P",
+                "municao": 6
+            }
+        ]
+    },
+    {
+        "id": 23,
+        "nome": "KC-130",
+        "tropas": 10,
+        "tipo": "aeronáutica",
+        "pacote":"default",
+        "categoria": "avião",
+        "função": "apoio",
+        "função_secundária":"reabastecedor",
+        "blindagem": "leve",
+        "dominios": ["ar"],
+        "restricoes_terreno": [],
+        "custo": 14000,
+        "movimento": 6,
+        "combustivel": 90,
+        "combustivelPorRodada":5,
+        "fd_base": 10,       
+        "imagem": "aviao_tanque.png",        
+        "skins":[],
+        "transportador": false,
+        "carrega_armas": false,
+        "armas":[],
+        "especial": "avião tanque que reabastece unidades aéreas proximas",    
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo": "aeronáutica"}],
+        "excecoes": [],
+        "fornece": ["reabastecimento"],
+        "suprimentosDisponiveis": {
+            "galoes": 150
+        },
+        "podeTransferirSuprimentos": false         
+    },
+    {
+        "id": 24,
+        "nome": "Navio Tanque",
+        "tropas": 10,
+        "tipo": "marinha",
+        "pacote":"default",
+        "categoria": "navio",
+        "função": "apoio",
+        "função_secundária":"suprimentos",
+        "blindagem": "leve",
+        "dominios": ["marinho"],
+        "restricoes_terreno": [],
+        "custo": 14500,
+        "movimento": 5,
+        "combustivel": 90,
+        "combustivelPorRodada":0,
+        "fd_base": 10,        
+        "imagem": "navio_tanque.png",        
+        "skins" :[],
+        "transportador": false,
+        "carrega_armas": false,
+        "armas":[],
+        "especial": "navio petroleiro que reabastece e rearma unidades navais proximas",    
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo":"marinha"}],
+        "excecoes": [],
+        "fornece": ["rearmamento","reabastecimento"],
+        "suprimentosDisponiveis": {
+            "galoes": 90,
+            "caixas": 24,            
+            "pecas": 30
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"marinha"},{"tipo":"exército"}]
+    }
+]

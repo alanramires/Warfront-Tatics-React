@@ -1,0 +1,16 @@
+.construcao {
+    pointer-events: none;
+    image-rendering: pixelated;
+    filter: drop-shadow(1px 1px 2px black);
+  }
+  
+@keyframes dancingFlames {
+  0% { transform: translateY(0px) scale(1); opacity: 1; }
+  20% { transform: translateY(-1px) scale(1.05); }
+  40% { transform: translateY(-2px) scale(0.95); }
+  60% { transform: translateY(-1px) scale(1.1); }
+  80% { transform: translateY(-2px) scale(0.98); }
+  100% { transform: translateY(0px) scale(1); opacity: 1; }
+}
+
+  

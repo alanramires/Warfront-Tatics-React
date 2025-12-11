@@ -1,0 +1,141 @@
+vou tentar te explicar e vc me diz o que achou
+
+✅ 1. Tropas e Tokens
+Quando você vê "tropas": 10, significa que este token representa 10 unidades reais (poderia ser 10 soldados, 10 aeronaves ou até 10 navios).
+
+Não é que tem só um soldado ou uma única aeronave no tabuleiro, mas sim um grupo abstraído por um único token.
+
+Por exemplo:
+→ Um token de Porta-Aviões com "tropas": 10 → significa a capacidade abstrata dele resistir e operar com sua tripulação e estrutura até esse número ser reduzido a zero.
+
+E mais: a força de ataque (FA) sempre é calculada com base no número de tropas vivas naquele token.
+
+✅ 2. Vagas de Transporte
+Quando a ficha fala "vagasMaximas": 2, não significa "duas aeronaves".
+
+→ Significa: duas unidades/tokens podem ser embarcadas.
+
+→ E cada token, como vimos, pode representar até 10 aeronaves.
+
+Ou seja:
+→ Um Porta-Aviões com "vagasMaximas": 2 → transporta até dois tokens de aeronaves → o que pode significar 20 caças ou helicópteros no total, se cada token tiver 10 tropas.
+
+Isso torna a gestão do transporte mais estratégica e evita que o jogo vire um pesadelo de micromanagement.
+
+✅ 3. Blindagem e Escala de Defesa
+Blindagem em Warfront Tactics não significa só “quantos centímetros de aço tem na fuselagem”.
+
+É uma categoria abstrata que combina:
+
+→ Resistência estrutural
+→ Propósito tático
+→ Capacidade defensiva realista
+
+Por exemplo:
+
+Blindagem Leve → FD (Força de Defesa) de 8 a 11 → infantaria, veículos leves, caças.
+
+Blindagem Média → FD de 12 a 14 → artilharias, APCs, Porta-Aviões, caças mais pesados.
+
+Blindagem Pesada → FD de 15 a 17 → tanques, bombardeiros, destróieres.
+
+O Porta-Aviões está com blindagem "média" e FD_base: 14 → coerente com o sistema, pois ele não é um navio de linha de frente como um destróier, mas também não é vulnerável como um cargueiro.
+
+✅ 4. FD_base e Defesa
+FD_base → Força de Defesa Base → é a resistência inicial da unidade, antes dos modificadores.
+
+Ela é fixa e não depende do número de tropas restantes.
+
+→ Exemplo:
+→ Um Porta-Aviões com FD_base: 14 → sempre terá essa defesa, mesmo que tenha perdido várias tropas.
+
+A defesa efetiva pode ser alterada por:
+✅ Modificadores de setup (ex: “Fortaleza x2”)
+✅ Condições táticas (ex: estar em terreno favorável)
+
+✅ 5. Transporte e Suprimento
+→ O Porta-Aviões é tanto um transportador quanto um supridor.
+
+Como transportador:
+
+Tem restrições:
+→ Só transporta avião, caça ou helicóptero (que sejam combatentes).
+→ Não pode transportar helicópteros de transporte.
+
+Só pode embarcar/desembarcar em:
+→ Portos Navais
+→ Terrenos de categoria “Padrão” (como Mar) ou “Desfavorável” (como Praia)
+→ Domínio “marinho”.  (Isso ajuda a evitar terrenos que tambem sejam padrão, como planicie, mas pertence ao dominio superficie)
+
+Isso significa que o porta aviões permite embarques em desembarques em alto mar sem problemas
+
+Como supridor:
+
+Pode realizar até 2 suprimentos por rodada.
+
+Só fornece suprimento para unidades aeronáuticas que estejam embarqueadas nele → porque o "alcanceSuprimento" é 0.
+
+Fornece:
+→ Reabastecimento (combustível)
+→ Rearmamento (munição)
+→ Reparos (peças/tropas)
+
+Mas:
+→ Não pode transferir suprimentos para outras unidades. Isso evita combos infinitos de reabastecimento entre porta-aviões.
+
+✅ 6. Estoque de Suprimentos
+O Porta-Aviões tem estoque real:
+
+300 galões → para reabastecer aeronaves.
+
+50 caixas de munição → para rearmar.
+
+50 peças → para reparar aeronaves.
+
+Esse estoque acaba.
+Quando acabar, ele precisa ser reabastecido em um porto ou receber suprimento de uma unidade logística (como um navio tanque que se aproxima para abastecer o porta aviões e seus suprimentos com municao e galoes para suas aeronaves)
+
+✅ 7. Sistema de Setup
+Os combates são resolvidos por:
+
+FA / FD = unidades eliminadas
+
+→ Mas tanto a FA (Força de Ataque) quanto a FD (Força de Defesa) são alteradas por setups → que contam a história daquele duelo:
+
+Exemplo:
+
+→ Um ataque impreciso → FA /2
+→ Um defensor fortaleza → FD x2
+→ Um ambiente favorável → bônus de precisão ou defesa
+
+Nada disso é sorte ou acaso.
+→ É tudo determinístico e modelado conforme a situação, o contexto e o posicionamento.
+
+✅ 8. Precisão e Ambiente
+A precisão também é influenciada pela diferença entre as categorias de terreno ou construção onde o atacante e o defensor estão.
+
+Por exemplo:
+
+→ Um ataque partindo de uma planície (padrão) contra um defensor numa montanha (favoravel) → o defensor recebe bônus de precisão (seus tiros arredondam a divisao para cima, ou em caso de divisão exta garante 1 abate a mais) e defesa. (montanhas costumam melhorar a fd_base em +2)
+
+Esse ajuste influencia como as frações de combate são arredondadas:
+
+→ Atacante com vantagem → arredonda pra cima e geralmente o defensor mantem o arredondamento padrão
+→ Defensor com vantagem → arredonda pra cima na retaliação, o atacante perde o arredondamento ficando padrão
+→ Atacante com desvantagem → arredonda pra baixo.
+
+Essa lógica cria uma dinâmica estratégica, onde o posicionamento no mapa é tão importante quanto a força bruta.
+
+✅ 9. Filosofia
+Tudo no Warfront Tactics foi feito para ser sistêmico, modular e universal.
+
+→ Não existem exceções ou gambiarras.
+→ Cada atributo, função e cálculo existe para reforçar a ideia de que a guerra é um jogo de decisões, logística e posicionamento — e não de sorte ou microgestão sem fim.
+
+O Porta-Aviões é só o exemplo mais complexo e completo desse design, mas a lógica é a mesma para todas as unidades:
+
+→ Transporte → por tokens
+→ Suprimento → com estoque real
+→ Combate → via setup e FA/FD
+→ Defesa → via blindagem categórica
+→ Decisão → sobre posicionamento e gestão

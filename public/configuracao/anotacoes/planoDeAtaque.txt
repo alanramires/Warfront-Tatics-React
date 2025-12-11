@@ -1,0 +1,62 @@
+existe uma matriz de lutas que ainda vou fazer o JSON dela, mas q basicamente diz na unidade Atacante x Defensor qual arma vc usa (ou não usa)
+ex: soldado vs submarino (ou não tem essa matriz ou ela é nula com as duas armas - ninguem atira em ninguem)
+tanque vs apc (arma primaria do tanque atirando em apc q revida com sua arma primaria)
+tanque vs soldado (arma secundaria vs soldado)
+acho q vc entendeu...
+
+no combate podemos ter o seguinte.
+
+situação A)
+0. padrao
+1. selecionado
+2. moveu pra si mesmo
+ESC volta pra selecionado, ESC volta pra padrão
+
+situação B)
+0. padrao
+1. selecionado
+2. moveu pra outro lugar
+ESC volta pra selecionado no lugar onde estava, ESC volta pra padrão
+
+e então vai entrar (em um futuro proximo)
+
+situação C)
+3. se moveu=0, armas alcance min e max variando (de 1 a x), e tem oponentes nesse alcance -> menu de ataque
+4. menu de ataque com a lista de oponentes no alvo de alcance entre min e max da arma (existem artilharias de alcance 3 a 5, entao quem ta em alcance 1 e 2 nao aparece, assim como existem submarinos de alcancer 1 a 3)
+ESC, volta pro 3
+ESC volta pra situação B se moveu ou situação A se estava parado
+
+situação D)
+3. se moveu>0, armas alcance min 1 (alcance max irrelevante), e tem oponentes nesse alcance -> menu de ataque
+4. 4. menu de ataque com a lista de oponentes no alvo de alcance 1
+ESC volta pro 3
+ESC volta pra situação B se moveu ou situação A se estava parado
+
+---
+proximos estados da unidade:
+neutro, selecionado, movimentando, mirandoParado, mirandoMovimentando
+
+FLUXOGRAMA
+
+neutro --[clicou]--> selecionando
+selecionando --[andou]--> movimentando
+selecionando --[ficouParado]--> parado
+parado --[inimigos em alcance 1~Y ou X~Y]--> mirandoParado
+movimentando --[inimigos em alcance 1]--> mirandoMovimentando
+mirandoParado --> alvos validos pela matriz de lutas (JSON) --> Confirmar ataque em alvo -→ resolve o combate (simultaneo se ambos tem alcanceMin = 1 e a distancia entre eles é 1; e apenas Atacante se distancia entre eles > 1 ) -→ unidade entra em estado "agiu" (jaAgiu: true) --> volta pro neutro.
+mirandoMovimentando --> Confirmar ataque em alvo -→ resolve o combate (simultaneo se ambos tem alcanceMin = 1 e a distancia entre eles é 1, apenas Atacante se Oponente não tem alcance 1, ou não tem arma que atira no oponente no JSON matriz de Lutas) -→ unidade entra em estado "agiu" (jaAgiu: true) --> volta pro neutro.
+
+mirandoParado --[ESC]--> parado
+mirandoMovimentando --[ESC]--> movimentando
+parado --[ESC]--> neutro
+movimentando --[ESC]--> selecionando
+selecionando --[ESC]--> neutro
+
+| Passo | O que fazer | Prioridade |
+|:--|:--|:--|
+| 1 | Preparar estados `mirandoParado` e `mirandoMovimentando` | 🔥 Altíssima |
+| 2 | Carregar (mock) uma matriz de combate simplificada | 🔥 Alta |
+| 3 | Detectar alvos válidos no alcance correto | 🔥 Alta |
+| 4 | Montar Painel de Ataque (lista de alvos clicáveis) | 🔥 Alta |
+| 5 | Resolver combate (simultâneo ou unidirecional) | 🔥 Alta |
+| 6 | Atualizar unidade para `jaAgiu: true` depois do ataque | 🔥 Alta |

@@ -1,0 +1,42 @@
+.mini-player {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(30, 30, 30, 0.9);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 8px;
+  box-shadow: 0 0 6px #000a;
+  z-index: 9999;
+  font-family: sans-serif;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mini-player button {
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 4px 8px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: background 0.2s;
+}
+
+.mini-player button:hover {
+  background: #666;
+}
+
+.mini-player input[type="number"] {
+  width: 45px;
+  padding: 2px;
+  border-radius: 4px;
+  border: 1px solid #666;
+  background: #222;
+  color: #fff;
+  text-align: center;
+}

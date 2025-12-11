@@ -1,0 +1,96 @@
+// RIFLE  (FA: 4)
+	(unidade.categoria: "infantaria")
+		oponente.categoria: "infantaria":"helicópteroTR"
+			==> modAtaque = "Ataque" : "Impreciso"
+// ROOF GUN  (FA: 6)
+	(unidade.categoria: "veiculo" & unidade.força: "leve" & unidade.blindagem: "leve")
+		oponente.categoria: "infantaria" || oponente.categoria: "veiculo" & oponente.força = "leve" & oponente.blindagem = "leve"
+			==> modAtaque = "Ataque" : "Impreciso"
+	(unidade.categoria: "veiculo" & unidade.força: "leve" & unidade.blindagem: "media")
+		oponente.categoria: "infantaria" 
+			==> modAtaque = "Ataque" : "Impreciso"
+	(unidade.categoria: "veiculo" & unidade.força: "media" & unidade.blindagem: "media")
+		oponente.categoria: "caça" 
+			==> modAtaque = "Impreciso" : "Ataque"
+	(unidade.categoria: "veiculo" & unidade.força: "pesada" & unidade.blindagem: "pesada")	
+			==> modAtaque = "Ataque"	
+	
+// TRACER GUN  (FA: 6)
+		==> modAtaque = "Impreciso"
+		
+// M-60 GUN (FA: 6)
+	(unidade.categoria: "helicóptero")
+		oponente.categoria: "infantaria":"helicóptero"
+			==> modAtaque = "Ataque" 
+		oponente.categoria: "helicópteroTR"
+			==> modAtaque = "Mira": "Impreciso
+	(unidade.categoria: "helicópteroTR")
+		oponente.categoria: "infantaria":"helicóptero":"helicópteroTR"
+			==> modAtaque = "Ataque" : "Impreciso"
+			
+// DECK GUN  (FA : 5)
+	(unidade.categoria: "navio")
+		oponente.categoria: "aviao":"helicóptero"
+			==> modAtaque = "Mira" 
+		oponente.categoria: "navio" & oponente.força: "pesada"
+			==> modAtaque = "Impreciso" : "Ataque"
+	
+// CANHAO 100mm (FA: 8)
+	(unidade.categoria: "veiculo" & unidade.força: "leve" & unidade.blindagem: "media")
+		oponente.tipo: "marinha"
+			==> modAtaque = "Impreciso" : "Ataque"
+			
+// CANHAO 105mm (FA: 9)
+	(unidade.categoria: "veiculo" & unidade.força: "media" & unidade.blindagem: "media")
+		oponente.tipo: "marinha"
+			==> modAtaque = "Impreciso" : "Ataque"
+			
+// CANHAO 110mm (FA: 10)
+		==> modAtaque = "Ataque"
+			
+// Projétil 115mm (FA: 8)
+	(unidade.categoria: "veiculo" & unidade.força: "leve" & unidade.blindagem: "media")
+		oponente.categoria: "infantaria"
+			==> modAtaque = "Impreciso" : "Ataque"
+			
+// Projétil 150mm (FA: 8)
+	(unidade.categoria: "veiculo" & unidade.força: "media" & unidade.blindagem: "media")
+		oponente.categoria: "infantaria"
+			==> modAtaque = "Impreciso" : "Ataque"			
+			
+// Projétil 155mm (FA: 10)
+		==> modAtaque = "Ataque"
+
+// Rockets (FA: 8)
+	(unidade.categoria: "veiculo" & unidade.força: "leve" & unidade.blindagem: "leve")
+		oponente.categoria: "infantaria" || oponente.categoria: "veiculo" & oponente.força = "leve" & oponente.blindagem = "leve"
+			==> modAtaque = "Ataque" : "Impreciso"
+	(unidade.categoria: "helicóptero")
+		oponente.categoria: "navio"
+			==> modAtaque = "Impreciso" : "Ataque"	
+			
+// Cruise Missile (FA: 10)
+	==> modAtaque = "Ataque"
+		
+// AutoGun (FA: 10)
+	==> modAtaque = "Ataque"		
+		
+// Spartan Missile (FA: 9)
+	==> modAtaque = "Ataque"
+
+// Seeker Missile (FA: 10)
+	(unidade.categoria: "caça" & unidade.força = "leve","media")
+		oponente.categoria: "caça" & oponente.força = "pesada" 
+			==> modAtaque = "Impreciso" : "Ataque"	
+			
+// Stinger RPG (FA: 5)
+	==> modAtaque = "Ataque"	
+	
+// Torpedo (FA: 10)
+	==> modAtaque = "Ataque"	
+	
+// LAW (FA: 7)
+	==> modAtaque = "Ataque"
+	
+// TOW II Bombas (FA: 9)
+	==> modAtaque = "Ataque"

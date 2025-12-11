@@ -1,0 +1,2967 @@
+{
+  "mapa": "mapa_20x20.json",
+  "jogadores": [
+    {
+      "cor": "verde",
+      "dinheiro": 19022,
+      "rendaPorTurno": 17000,
+      "turnosJogados": 5,
+      "estiloIA": "neutro"
+    },
+    {
+      "cor": "vermelho",
+      "dinheiro": 1400,
+      "rendaPorTurno": 16000,
+      "turnosJogados": 4,
+      "estiloIA": "defensivo"
+    },
+    {
+      "cor": "azul",
+      "dinheiro": 5750,
+      "rendaPorTurno": 17000,
+      "turnosJogados": 4,
+      "estiloIA": "defensivo"
+    },
+    {
+      "cor": "amarelo",
+      "dinheiro": 0,
+      "rendaPorTurno": 16000,
+      "turnosJogados": 4,
+      "estiloIA": "alternancia"
+    }
+  ],
+  "jogadorDaVez": "verde",
+  "unidades": [
+    {
+      "id": 1,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 0,
+        "coluna": 14
+      },
+      "combustivelAtual": 49,
+      "tropasAtual": 8,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 7
+        }
+      ],
+      "unidadesTransportadas": [],
+      "explodindo": false
+    },
+    {
+      "id": 2,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "verde",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 5,
+        "coluna": 2
+      },
+      "combustivelAtual": 55,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "unidadesTransportadas": [
+        50,
+        49
+      ]
+    },
+    {
+      "id": 4,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 4,
+        "coluna": 6
+      },
+      "combustivelAtual": 92,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "idUnidade": 19,
+      "nome": "Destroyer",
+      "movimento": 5,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 1,
+        "coluna": 10
+      },
+      "combustivelAtual": 80,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 13,
+          "nome": "Cruise",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "idUnidade": 22,
+      "nome": "Submarino",
+      "movimento": 4,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "verde",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 2,
+        "coluna": 11
+      },
+      "combustivelAtual": 78,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 18,
+          "nome": "Torpedo",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "idUnidade": 17,
+      "nome": "Apache",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 1,
+        "coluna": 14
+      },
+      "combustivelAtual": 59,
+      "tropasAtual": 1,
+      "armasEmbarcadas": [
+        {
+          "idArma": 12,
+          "nome": "Rockets",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 6
+        }
+      ],
+      "explodindo": false
+    },
+    {
+      "id": 9,
+      "idUnidade": 17,
+      "nome": "Apache",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 0,
+        "coluna": 16
+      },
+      "combustivelAtual": 57,
+      "tropasAtual": 9,
+      "armasEmbarcadas": [
+        {
+          "idArma": 12,
+          "nome": "Rockets",
+          "municaoAtual": 3
+        },
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "explodindo": false
+    },
+    {
+      "id": 10,
+      "idUnidade": 21,
+      "nome": "Fragata",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 7,
+        "coluna": 18
+      },
+      "combustivelAtual": 76,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 4,
+          "nome": "Deck Gun",
+          "municaoAtual": 9
+        }
+      ],
+      "unidadesTransportadas": [
+        32,
+        14
+      ]
+    },
+    {
+      "id": 11,
+      "idUnidade": 21,
+      "nome": "Fragata",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 10,
+        "coluna": 27
+      },
+      "combustivelAtual": 82,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 4,
+          "nome": "Deck Gun",
+          "municaoAtual": 9
+        }
+      ],
+      "unidadesTransportadas": [
+        36
+      ]
+    },
+    {
+      "id": 12,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 7,
+        "coluna": 18
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 14
+    },
+    {
+      "id": 13,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 7,
+        "coluna": 18
+      },
+      "combustivelAtual": 97,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 32
+    },
+    {
+      "id": 14,
+      "idUnidade": 12,
+      "nome": "APC",
+      "movimento": 6,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 7,
+        "coluna": 18
+      },
+      "combustivelAtual": 64,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 2,
+          "nome": "Roof Gun",
+          "municaoAtual": 9
+        }
+      ],
+      "unidadesTransportadas": [
+        12
+      ],
+      "embarcadoEm": 10
+    },
+    {
+      "id": 16,
+      "idUnidade": 19,
+      "nome": "Destroyer",
+      "movimento": 5,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 13,
+        "coluna": 3
+      },
+      "combustivelAtual": 80,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 13,
+          "nome": "Cruise",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 18,
+        "coluna": 5
+      },
+      "combustivelAtual": 93,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 20,
+        "coluna": 6
+      },
+      "combustivelAtual": 95,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "idUnidade": 19,
+      "nome": "Destroyer",
+      "movimento": 5,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 13,
+        "coluna": 2
+      },
+      "combustivelAtual": 80,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 13,
+          "nome": "Cruise",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 18,
+        "coluna": 25
+      },
+      "combustivelAtual": 93,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 22,
+        "coluna": 23
+      },
+      "combustivelAtual": 97,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 25
+    },
+    {
+      "id": 24,
+      "idUnidade": 19,
+      "nome": "Destroyer",
+      "movimento": 5,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 21,
+        "coluna": 16
+      },
+      "combustivelAtual": 75,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 13,
+          "nome": "Cruise",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 23,
+        "coluna": 17
+      },
+      "combustivelAtual": 45,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "unidadesTransportadas": [
+        23
+      ]
+    },
+    {
+      "id": 26,
+      "idUnidade": 22,
+      "nome": "Submarino",
+      "movimento": 4,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "amarelo",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 21,
+        "coluna": 17
+      },
+      "combustivelAtual": 78,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 18,
+          "nome": "Torpedo",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "idUnidade": 14,
+      "nome": "Caça B",
+      "movimento": 8,
+      "cor": "verde",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 10,
+        "coluna": 11
+      },
+      "combustivelAtual": 70,
+      "tropasAtual": 9,
+      "armasEmbarcadas": [
+        {
+          "idArma": 16,
+          "nome": "Seeker",
+          "municaoAtual": 3
+        },
+        {
+          "idArma": 3,
+          "nome": "Tracer Gun",
+          "municaoAtual": 6
+        }
+      ],
+      "explodindo": false
+    },
+    {
+      "id": 28,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 2,
+        "coluna": 5
+      },
+      "combustivelAtual": 97,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "idUnidade": 13,
+      "nome": "Suprimentos",
+      "movimento": 5,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 5,
+        "coluna": 3
+      },
+      "combustivelAtual": 56,
+      "tropasAtual": 10,
+      "unidadesTransportadas": [],
+      "suprimentosDisponiveis": {
+        "caixas": 24,
+        "galoes": 49,
+        "pecas": 10
+      }
+    },
+    {
+      "id": 30,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 6,
+        "coluna": 5
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "idUnidade": 17,
+      "nome": "Apache",
+      "movimento": 5,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 1,
+        "coluna": 13
+      },
+      "combustivelAtual": 60,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 12,
+          "nome": "Rockets",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "idUnidade": 12,
+      "nome": "APC",
+      "movimento": 6,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 7,
+        "coluna": 18
+      },
+      "combustivelAtual": 64,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 2,
+          "nome": "Roof Gun",
+          "municaoAtual": 9
+        }
+      ],
+      "unidadesTransportadas": [
+        13
+      ],
+      "embarcadoEm": 10
+    },
+    {
+      "id": 34,
+      "idUnidade": 17,
+      "nome": "Apache",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 1,
+        "coluna": 15
+      },
+      "combustivelAtual": 60,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 12,
+          "nome": "Rockets",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 5,
+        "coluna": 22
+      },
+      "combustivelAtual": 93,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "idUnidade": 3,
+      "nome": "Tanque B",
+      "movimento": 4,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 10,
+        "coluna": 27
+      },
+      "combustivelAtual": 28,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 6,
+          "nome": "Canhão 100mm",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 2,
+          "nome": "Roof Gun",
+          "municaoAtual": 6
+        }
+      ],
+      "embarcadoEm": 11
+    },
+    {
+      "id": 37,
+      "idUnidade": 19,
+      "nome": "Destroyer",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 1,
+        "coluna": 24
+      },
+      "combustivelAtual": 85,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 13,
+          "nome": "Cruise",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "idUnidade": 13,
+      "nome": "Suprimentos",
+      "movimento": 5,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 16,
+        "coluna": 3
+      },
+      "combustivelAtual": 55,
+      "tropasAtual": 10,
+      "unidadesTransportadas": [],
+      "suprimentosDisponiveis": {
+        "caixas": 24,
+        "galoes": 40,
+        "pecas": 10
+      }
+    },
+    {
+      "id": 39,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 22,
+        "coluna": 9
+      },
+      "combustivelAtual": 53,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "unidadesTransportadas": [
+        41,
+        40
+      ]
+    },
+    {
+      "id": 40,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 22,
+        "coluna": 9
+      },
+      "combustivelAtual": 98,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 39
+    },
+    {
+      "id": 41,
+      "idUnidade": 2,
+      "nome": "Bazuqueiro",
+      "movimento": 2,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 22,
+        "coluna": 9
+      },
+      "combustivelAtual": 68,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 19,
+          "nome": "LAW",
+          "municaoAtual": 3
+        },
+        {
+          "idArma": 17,
+          "nome": "Stinger",
+          "municaoAtual": 3
+        }
+      ],
+      "embarcadoEm": 39
+    },
+    {
+      "id": 42,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 17,
+        "coluna": 21
+      },
+      "combustivelAtual": 97,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 46
+    },
+    {
+      "id": 43,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 17,
+        "coluna": 21
+      },
+      "combustivelAtual": 98,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 46
+    },
+    {
+      "id": 44,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 17,
+        "coluna": 27
+      },
+      "combustivelAtual": 94,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "idUnidade": 15,
+      "nome": "Caça A",
+      "movimento": 9,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 2,
+        "coluna": 17
+      },
+      "combustivelAtual": 62,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 16,
+          "nome": "Seeker",
+          "municaoAtual": 5
+        },
+        {
+          "idArma": 3,
+          "nome": "Tracer Gun",
+          "municaoAtual": 8
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 17,
+        "coluna": 21
+      },
+      "combustivelAtual": 54,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "unidadesTransportadas": [
+        43,
+        42
+      ]
+    },
+    {
+      "id": 47,
+      "idUnidade": 23,
+      "nome": "KC-130",
+      "movimento": 6,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 9,
+        "coluna": 10
+      },
+      "combustivelAtual": 79,
+      "tropasAtual": 10,
+      "suprimentosDisponiveis": {
+        "caixas": 0,
+        "galoes": 136,
+        "pecas": 0
+      }
+    },
+    {
+      "id": 48,
+      "idUnidade": 14,
+      "nome": "Caça B",
+      "movimento": 8,
+      "cor": "verde",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 10,
+        "coluna": 10
+      },
+      "combustivelAtual": 70,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 16,
+          "nome": "Seeker",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 3,
+          "nome": "Tracer Gun",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 5,
+        "coluna": 2
+      },
+      "combustivelAtual": 97,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 2
+    },
+    {
+      "id": 50,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 5,
+        "coluna": 2
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 2
+    },
+    {
+      "id": 51,
+      "idUnidade": 14,
+      "nome": "Caça B",
+      "movimento": 8,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 4,
+        "coluna": 24
+      },
+      "combustivelAtual": 67,
+      "tropasAtual": 2,
+      "armasEmbarcadas": [
+        {
+          "idArma": 16,
+          "nome": "Seeker",
+          "municaoAtual": 3
+        },
+        {
+          "idArma": 3,
+          "nome": "Tracer Gun",
+          "municaoAtual": 6
+        }
+      ],
+      "explodindo": false
+    },
+    {
+      "id": 52,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "vermelho",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 3,
+        "coluna": 25
+      },
+      "combustivelAtual": 97,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 20,
+        "coluna": 5
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 21,
+        "coluna": 4
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 21,
+        "coluna": 24
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "idUnidade": 14,
+      "nome": "Caça B",
+      "movimento": 8,
+      "cor": "amarelo",
+      "inverter": true,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 12,
+        "coluna": 22
+      },
+      "combustivelAtual": 62,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 16,
+          "nome": "Seeker",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 3,
+          "nome": "Tracer Gun",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 0,
+        "coluna": 13
+      },
+      "combustivelAtual": 95,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": null
+    },
+    {
+      "id": 57,
+      "idUnidade": 7,
+      "nome": "Obus Médio",
+      "movimento": 4,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 3,
+        "coluna": 2
+      },
+      "combustivelAtual": 50,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 10,
+          "nome": "Projétil 150mm",
+          "municaoAtual": 6
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "idUnidade": 10,
+      "nome": "AAA",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 2,
+        "coluna": 26
+      },
+      "combustivelAtual": 50,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 14,
+          "nome": "Auto Gun",
+          "municaoAtual": 5
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 3,
+        "coluna": 27
+      },
+      "combustivelAtual": 99,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 2,
+        "coluna": 27
+      },
+      "combustivelAtual": 99,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "idUnidade": 17,
+      "nome": "Apache",
+      "movimento": 5,
+      "cor": "vermelho",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 4,
+        "coluna": 27
+      },
+      "combustivelAtual": 70,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 12,
+          "nome": "Rockets",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "idUnidade": 8,
+      "nome": "Obus Pesado",
+      "movimento": 1,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 15,
+        "coluna": 3
+      },
+      "combustivelAtual": 8,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 11,
+          "nome": "Projétil 155mm",
+          "municaoAtual": 3
+        }
+      ],
+      "embarcadoEm": null
+    },
+    {
+      "id": 62,
+      "idUnidade": 8,
+      "nome": "Obus Pesado",
+      "movimento": 1,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 21,
+        "coluna": 3
+      },
+      "combustivelAtual": 10,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 11,
+          "nome": "Projétil 155mm",
+          "municaoAtual": 3
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "azul",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 20,
+        "coluna": 3
+      },
+      "combustivelAtual": 60,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "unidadesTransportadas": []
+    },
+    {
+      "id": 22,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "amarelo",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 23,
+        "coluna": 16
+      },
+      "combustivelAtual": 96,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": null
+    },
+    {
+      "id": 64,
+      "idUnidade": 14,
+      "nome": "Caça B",
+      "movimento": 8,
+      "cor": "amarelo",
+      "inverter": false,
+      "visivel": true,
+      "visivelPara": "todos",
+      "jaAgiu": true,
+      "posicao": {
+        "linha": 20,
+        "coluna": 26
+      },
+      "combustivelAtual": 70,
+      "tropasAtual": 10,
+      "armasEmbarcadas": [
+        {
+          "idArma": 16,
+          "nome": "Seeker",
+          "municaoAtual": 4
+        },
+        {
+          "idArma": 3,
+          "nome": "Tracer Gun",
+          "municaoAtual": 6
+        }
+      ]
+    }
+  ],
+  "construcoes": [
+    {
+      "id": 1,
+      "construcao": "HQ",
+      "controladoPor": "verde",
+      "capturaAtual": 40,
+      "capturaMaxima": 40,
+      "renda": 4000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 2
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Favorável",
+        "fd_bonus": 2,
+        "pontos": 3
+      },
+      "especial": ""
+    },
+    {
+      "id": 2,
+      "construcao": "Barracks",
+      "controladoPor": "verde",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 3
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 3,
+      "construcao": "Barracks",
+      "controladoPor": "verde",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 3,
+        "coluna": 2
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 4,
+      "construcao": "Aeroporto",
+      "controladoPor": "verde",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 4
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 5,
+      "construcao": "Aeroporto",
+      "controladoPor": "verde",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 4,
+        "coluna": 2
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 6,
+      "construcao": "Porto",
+      "controladoPor": "verde",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 1
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 7,
+      "construcao": "Porto",
+      "controladoPor": "verde",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 3,
+        "coluna": 1
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 8,
+      "construcao": "HQ",
+      "controladoPor": "vermelho",
+      "capturaAtual": 40,
+      "capturaMaxima": 40,
+      "renda": 4000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 27
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Favorável",
+        "fd_bonus": 2,
+        "pontos": 3
+      },
+      "especial": ""
+    },
+    {
+      "id": 9,
+      "construcao": "Barracks",
+      "controladoPor": "vermelho",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 26
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 10,
+      "construcao": "Barracks",
+      "controladoPor": "vermelho",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 3,
+        "coluna": 27
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 11,
+      "construcao": "Aeroporto",
+      "controladoPor": "vermelho",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 25
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 12,
+      "construcao": "Aeroporto",
+      "controladoPor": "vermelho",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 4,
+        "coluna": 27
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 13,
+      "construcao": "Porto",
+      "controladoPor": "vermelho",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 2,
+        "coluna": 28
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 14,
+      "construcao": "Porto",
+      "controladoPor": "vermelho",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 3,
+        "coluna": 28
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 15,
+      "construcao": "HQ",
+      "controladoPor": "azul",
+      "capturaAtual": 40,
+      "capturaMaxima": 40,
+      "renda": 4000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 2
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Favorável",
+        "fd_bonus": 2,
+        "pontos": 3
+      },
+      "especial": ""
+    },
+    {
+      "id": 16,
+      "construcao": "Barracks",
+      "controladoPor": "azul",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 2
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 17,
+      "construcao": "Barracks",
+      "controladoPor": "azul",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 3
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 18,
+      "construcao": "Aeroporto",
+      "controladoPor": "azul",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 19,
+        "coluna": 2
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 19,
+      "construcao": "Aeroporto",
+      "controladoPor": "azul",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 3
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 20,
+      "construcao": "Porto",
+      "controladoPor": "azul",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 1
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 21,
+      "construcao": "Porto",
+      "controladoPor": "azul",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 1
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 22,
+      "construcao": "HQ",
+      "controladoPor": "amarelo",
+      "capturaAtual": 40,
+      "capturaMaxima": 40,
+      "renda": 4000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 27
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Favorável",
+        "fd_bonus": 2,
+        "pontos": 3
+      },
+      "especial": ""
+    },
+    {
+      "id": 23,
+      "construcao": "Barracks",
+      "controladoPor": "amarelo",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 27
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 24,
+      "construcao": "Barracks",
+      "controladoPor": "amarelo",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 26
+      },
+      "unidades_vendidas": [
+        "exército"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 25,
+      "construcao": "Aeroporto",
+      "controladoPor": "amarelo",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 25
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 26,
+      "construcao": "Aeroporto",
+      "controladoPor": "amarelo",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 26
+      },
+      "unidades_vendidas": [
+        "aeronáutica"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 27,
+      "construcao": "Porto",
+      "controladoPor": "amarelo",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 21,
+        "coluna": 28
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 28,
+      "construcao": "Porto",
+      "controladoPor": "amarelo",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 28
+      },
+      "unidades_vendidas": [
+        "marinha"
+      ],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 29,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 11,
+        "coluna": 13
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 30,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 11,
+        "coluna": 14
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 31,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 11,
+        "coluna": 15
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 32,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 12,
+        "coluna": 14
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 32,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 12,
+        "coluna": 16
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 33,
+      "construcao": "Aeroporto",
+      "controladoPor": "",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 12,
+        "coluna": 15
+      },
+      "unidades_vendidas": [],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 34,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 0,
+        "coluna": 13
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 35,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 0,
+        "coluna": 14
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 36,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 0,
+        "coluna": 15
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 37,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 0,
+        "coluna": 16
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 38,
+      "construcao": "Porto",
+      "controladoPor": "",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 1,
+        "coluna": 14
+      },
+      "unidades_vendidas": [],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 39,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 23,
+        "coluna": 13
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 40,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 23,
+        "coluna": 14
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 41,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 23,
+        "coluna": 15
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 42,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 23,
+        "coluna": 16
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 43,
+      "construcao": "Porto",
+      "controladoPor": "",
+      "capturaAtual": 30,
+      "capturaMaxima": 30,
+      "renda": 2000,
+      "posicao": {
+        "linha": 22,
+        "coluna": 15
+      },
+      "unidades_vendidas": [],
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica",
+        "marinha"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 44,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 8,
+        "coluna": 3
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 45,
+      "construcao": "Cidade",
+      "controladoPor": "verde",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 6,
+        "coluna": 5
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 46,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 10,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 4,
+        "coluna": 6
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 47,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 8,
+        "coluna": 27
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 48,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 6,
+        "coluna": 24
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 49,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 4,
+        "coluna": 23
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 50,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 15,
+        "coluna": 2
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 51,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 10,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 18,
+        "coluna": 5
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 52,
+      "construcao": "Cidade",
+      "controladoPor": "azul",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 6
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 53,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 15,
+        "coluna": 27
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 54,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 10,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 18,
+        "coluna": 25
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    },
+    {
+      "id": 55,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "capturaAtual": 20,
+      "capturaMaxima": 20,
+      "renda": 1000,
+      "posicao": {
+        "linha": 20,
+        "coluna": 23
+      },
+      "unidades_vendidas": "[]",
+      "unidades_permitidas": [
+        "exército",
+        "aeronáutica"
+      ],
+      "categoria": {
+        "nome": "Melhorado",
+        "fd_bonus": 1,
+        "pontos": 2
+      },
+      "especial": ""
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "construcoes": [   
+  {
+    "id": 1,
+    "idConstrucao": 5,
+    "construcao": "Aeroporto",
+    "posicao": {"linha": 2, "coluna": 2},
+    "controladoPor": "verde",
+    "vendeUnidades": true,
+    "estoque": {
+      "galoes": "infinito",
+      "caixas": "infinito",
+      "pecas": "infinito"
+    }
+  },
+  {
+    "id": 2,
+    "idConstrucao": 5,
+    "construcao": "Aeroporto",
+    "posicao": {"linha": 5, "coluna": 5},
+    "controladoPor": null,
+    "vendeUnidades": false,
+    "estoque": {
+      "galoes": 50,
+      "caixas": 50,
+      "pecas": 50
+    }
+  },
+  {
+      "id": 3,
+      "idConstrucao": 2,
+      "construcao": "Cidade",      
+      "posicao": {"linha": 5,"coluna": 12},
+      "controladoPor": null,
+      "estoque": {
+        "galoes": 50,
+        "caixas": 50,
+        "pecas": 50
+      }
+    }
+  ],
+  "tiles": [    
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "montanha", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"],
+      ["planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar"]
+  ]
+}

@@ -1,0 +1,191 @@
+[
+       {
+        "id": 1,
+        "nome": "HQ",
+		"tipo": "hq",
+        "movimento": 0,
+        "imagem": "hq.png",
+        "captura": 40,
+        "renda": 4000,
+        "vendeUnidades": true,
+        "unidades_vendidas": [
+            "exército"
+        ],
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Favorável",
+            "fd_bonus": 3,
+            "pontos": 3
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo":"exército"}],
+        "excecoes": [],
+        "fornece": ["rearmamento","reabastecimento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": "infinito",
+            "caixas": "infinito",            
+            "pecas": "infinito"
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"exército"}],
+        "especial":"Se capturado, o jogador é eliminado"
+    },
+    {
+        "id": 2,
+        "nome": "Cidade",
+		"tipo": "cidade",
+        "movimento": 0,
+        "imagem": "cidade.png",
+        "captura": 20,
+        "renda": 1000,
+        "vendeUnidades": false,
+        "unidades_vendidas": "[]",
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Melhorado",
+            "fd_bonus": 1,
+            "pontos": 2
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo":"exército"}],
+        "excecoes": [],
+        "fornece": ["rearmamento","reabastecimento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": "infinito",
+            "caixas": "infinito",            
+            "pecas": "infinito"
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"exército"}],
+        "especial":""
+    },
+    {
+        "id": 3,
+        "nome": "Porto Naval",
+		"tipo": "porto_naval",
+        "movimento": 0,
+        "imagem": "porto_naval.png",
+        "captura": 30,
+        "renda": 2000,
+        "vendeUnidades": true,
+        "unidades_vendidas": [
+            "marinha"
+        ],
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica",
+            "marinha"
+        ],
+        "categoria": {
+            "nome": "Melhorado",
+            "fd_bonus": 1,
+            "pontos": 2
+        },
+         "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo":"marinha"}],
+        "excecoes": [],
+        "fornece": ["rearmamento","reabastecimento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": "infinito",
+            "caixas": "infinito",            
+            "pecas": "infinito"
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"marinha"}],
+        "especial":""
+    },
+    {
+        "id": 4,
+        "nome": "Barracks",
+		"tipo": "barracks",
+        "movimento": 0,
+        "imagem": "barracks.png",
+        "captura": 30,
+        "renda": 2000,
+        "vendeUnidades": true,
+        "unidades_vendidas": [
+            "exército"
+        ],
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Melhorado",
+            "fd_bonus": 1,
+            "pontos": 2
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo":"exército"}],
+        "excecoes": [],
+        "fornece": ["rearmamento","reabastecimento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": "infinito",
+            "caixas": "infinito",            
+            "pecas": "infinito"
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"exército"}],
+        "especial":""
+    },
+    {
+        "id": 5,
+        "nome": "Aeroporto",
+		"tipo": "aeroporto",
+        "movimento": 0,
+        "imagem": "aeroporto.png",
+        "captura": 30,
+        "renda": 2000,
+        "vendeUnidades":true,
+        "unidades_vendidas": [
+            "aeronáutica"
+        ],
+        "unidades_permitidas": [
+            "exército",
+            "aeronáutica"
+        ],
+        "categoria": {
+            "nome": "Melhorado",
+            "fd_bonus": 1,
+            "pontos": 2
+        },
+        "supridor": true,
+        "limiteSuprimento": 2,
+        "alcanceSuprimento": 1,
+        "alvoSuprimento": [{"tipo":"aeronáutica"}],
+        "excecoes": [],
+        "fornece": ["rearmamento","reabastecimento","reparos"],
+        "suprimentosDisponiveis": {
+            "galoes": "infinito",
+            "caixas": "infinito",            
+            "pecas": "infinito"
+        },
+        "podeTransferirSuprimentos": true,
+        "limiteTransferencia": 1,
+        "alcanceTransferencia": 1,
+        "alvoTransferencia": [{"tipo":"aeronáutica"}],
+        "especial":""
+    }
+]

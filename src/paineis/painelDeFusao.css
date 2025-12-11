@@ -1,0 +1,18 @@
+.hex-destacado-fusao::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: cyan;
+  opacity: 0.6;
+  animation: pulsar 1.2s infinite ease-in-out;
+  top: 6px;
+  right: 6px;
+}
+
+@keyframes pulsar {
+  0% { opacity: 0.3; }
+  50% { opacity: 0.8; }
+  100% { opacity: 0.3; }
+}

@@ -1,0 +1,44 @@
+Lista de Melhorias
+S = feito, N = novo, P = previsto/planejado, F = foco atual
+
+Feito   Área	                            Esperado
+S       Painel de Terreno	                Mostra a imagem do terreno, coordenadas e atributos (movimento, defesa, especial)
+S       Painel de Unidade	                Exibe a imagem colorida da unidade com máscara, nome, tropas, movimento, combustível, armas
+S       ESC para fechar painéis	            ESC fecha Painel de Terreno e Painel de Unidade se está neutro
+S       ESC no Mover/Cancelar/Trocar	    ESC fecha só o painel de mover, mantendo unidade selecionada e área verde ativa
+S       ESC no movimento real	            ESC cancela movimento e volta para a posição original
+P       Controle fino dos estados	        Fluxo lógico entre neutro, selecionando, movimentando, mirando (em planejamento)
+S       HUD adaptativo	                    Painel de Controle muda de posição (esquerda/direita) dependendo do mouse e espaço
+N       Custo de terreno no hover	        Ao passar o mouse no hex, exibe custo de movimentação e bônus de defesa
+S       Coordenadas no Painel de Terreno    Mostra onde o jogador clicou no mapa (linha, coluna)
+N       Custo e combustível ao mover	    Painel de movimento mostra em tempo real casas gastas e combustível usado
+S       Área de movimento colorida	        Área válida destacada semitransparente com cor do exército selecionado
+S       Clique em si mesmo           	    Mostra painel Mover/Cancelar/Trocar corretamente
+P       Click fora da área	                Volta a abrir Painel de Terreno normalmente (não bloqueia), por enquanto se estiver selecionado não pode clicar no terreno, mas pode ver outras tropas
+N       Mini-mapa	                        Pequeno mapa com pinos indicando posições das unidades
+N       Painel de resumo de turno	        Ao terminar o turno, mostrar número de unidades movidas, atacadas, cidades capturadas
+N       Banner no meio da tela do General   Ao terminar o turno, por 2 ou 3 segundos, mostra o baner do general da vez atualizado com a foto e o dizer "Vez do General (cor)"
+N       Botao Finalizar Turno destacado     Se qtd JaAgiu: 0, fica realçando o botão pra lembrar o jogador q é tranquilo terminar o turno.
+S       Terminar Turno a qq hora            As vezes vc simplesmente está satisfeito com a posição de todo mundo, mas com tela de confirmação antes "Tem certeza?"
+S       Lembrete Antes de Terminar          Se ainda houverem unidades a mover e ele quer finalizar o turno "Ainda tem unidades a mover, quer finalizar assim mesmo?"
+P       Download após finalizar o Turno     Uma mensagem "Quer fazer o download do JSON salvo? (opcional)" sim faz o download / não só encerra o turno, só então vez passa e o banner do general aparece
+N       Atalhos de teclado	                Tab para pular entre unidades disponíveis, ENTER pra Confirmar movimento ou o passo seguinte do fluxo de mover e atacar.
+N       Modo Turbo de movimentação	        Opcional: unidades podem "voar" para o destino ao invés de andar passo a passo  (velocidades diferentes no mover passo a passo ao inves de index*150 ser mais curto pra voadores e mais longos pra tanques)
+N       Confirmação visual de cancelamento	Ao cancelar um movimento, piscar o hex de origem para dar feedback ao jogador, ou um som de cancelamento
+N       Animação suave de área verde	    Pequena pulsação nos hexes disponíveis (opcional, estética)
+N       Pequenos ícones nas unidades    	Mostrar ícones minúsculos sobre a unidade (tipo 💣 para bombas, 🔥 para jaAgiu) sem poluir, pode ser útil no mini-mapa
+N       Indicador de ação pendente          Unidades que ainda podem agir poderiam ter uma borda levemente pulsante	
+N       Stack de mensagens rápidas	        Por exemplo: "Movimento cancelado", "Área de ataque disponível", pequenos avisos que somem em 1s	
+N       Efeitos sonoros leves	            Som de click ao selecionar, som de confirmação ao mover, som diferente ao cancelar	
+P       Pequeno log de ações	            No HUD, uma listinha curta tipo: "Soldado moveu", "Tanque cancelou ataque", "Obus disparou", está previsto para jogar offline um log ao estilo Xadres SD:C4,C5 (soldado foi de c4 pra c5) entre outros
+N       Visual de ataque	                Quando estiver em modo de ataque (mirando), mudar o cursor para mira 🎯 e destacar hexes inimigos em vermelho
+N       Editor de mapa                      Permite criar mapas e carregar como JSON
+N       Administração                       Área pra configurar matriz de lutas, setups, armas, terrenos, unidades...
+
+🛡️ Filosofia central:
+"Interface fluída, ações claras, punição zero por testar, informação essencial visível sem poluir."
+"Cada ação é um avanço. Cada ESC é um retrocesso. Nunca quebrar a sequência lógica do turno."
+
+
+- atalho de teclado pelo numpad ou teclado numerico
+- quadradinhos de mira pulsantes em vermelho (assim como o destroyer pulsa em preto) em todos que estão no alcance, esses quadradinhos seriam clicaveis e iriam para o painel de confirmar alvo (ou seja, varias formas de se escolher um alvo, seja por lista, por teclado numerico ou clique)

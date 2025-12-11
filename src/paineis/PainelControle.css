@@ -1,0 +1,60 @@
+.painel-controle {
+    background-color: rgba(0, 0, 0, 0.85);
+    border: 1px solid #00ff00;
+    border-radius: 8px;
+    padding: 10px;
+    z-index: 100;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  
+  .botao-controle {
+    background-color: black;
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    padding: 8px 12px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 4px;
+  }
+  
+  .botao-controle:hover {
+    background-color: #00ff00;
+    color: black;
+  }
+  
+  .statusUnidades {
+    margin-top: 4px;
+    font-size: 14px;
+    color: lime; /* verde claro chamativo */
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .painel-controle-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 6px 10px;
+    border-radius: 6px 6px 0 0;
+    cursor: move;
+    font-size: 14px;
+  }
+  
+  .painel-controle-fechar {
+    background: transparent;
+    border: none;
+    color: inherit;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .painel-controle-body {
+    font-size: 13px;
+  }
+  
+  .fechar {
+    cursor: pointer;
+    margin-left: 8px;
+  }

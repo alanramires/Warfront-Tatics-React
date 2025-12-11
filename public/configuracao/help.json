@@ -1,0 +1,191 @@
+{
+  "referencias": {
+    "tipos": ["exército", "marinha", "aeronáutica"],
+    "categorias": {
+      "exército": ["infantaria", "veículo", "blindado"],
+      "aeronáutica": ["caça", "avião", "helicóptero"],
+      "marinha": ["navio", "submarino"]
+    },
+    "funcoes": {
+      "exército": ["combatente", "artilheiro", "transporte", "interceptador", "apoio"],
+      "aeronáutica": ["combatente", "transporte", "interceptador", "superioridade aérea", "apoio"],
+      "marinha": ["combatente", "artilheiro", "transporte", "apoio"]
+    },
+    "blindagem": {
+      "leve": [8, 11],
+      "media": [12, 14],
+      "pesada": [15, 17]
+    },
+     "forca": {
+      "leve": [4, 6],
+      "media": [7, 8],
+      "pesada": [9, 10]
+    },
+    "dominios": {
+      "ar": "espaço aéreo",
+      "superficie": ["montanha", "floresta", "terra", "estrada", "planicie"],
+      "marinho": ["praia", "mar"]
+    },
+    "terrenos": {
+      "montanha": "favorável FD+1 mov 1 com restrições",
+      "floresta": "melhorado FD+1 mov 1",
+      "terra": "padrão FD+0",
+      "mar": "padrão FD+0",
+      "estrada": "desfavorável FD-1",
+      "praia": "desfavorável FD-1",
+      "planicie": "padrão FD+0",
+      "ar": "padrão FD+0"
+    },
+    "categorias_terreno": {
+      "favorável": "+3 pontos",
+      "melhorado": "+2 pontos",
+      "padrão": "+1 pontos",
+      "desfavorável": "0 pontos"
+    },
+    "terrenos_precisao": {
+      "conceito": "Diferença de pontos entre categorias do terreno do Atacante e Defensor determina o arredondamento.",
+      "regras": {
+        "+2 ou superior": "⬆️⬇️ (vantagem extrema ou desvantagem extrema)",
+        "+0 ou +1": "⬆️🔁 (vantagem leve)",
+        "-1": "🔁🔁 (neutro)",
+        "-2 ou inferior": "⬇️⬆️ (desvantagem forte)"
+      }
+    },
+    "construcoes": ["hq", "aeroporto", "porto naval", "barracks", "cidades"],
+  "EscalaNarrativa": {
+  "Ataque": {
+    "0": "Ataque ÷2 → Impreciso → o ataque falha grosseiramente.",
+    "1": "Ataque -5 → Desbalanceado → está fora de foco, mal posicionado.",
+    "2": "Ataque -2 → Supressão → busca volume, não precisão.",
+    "3": "Ataque +0 → Ataque → o padrão, a tentativa regular.",
+    "4": "Ataque +2 → Mira → foco, concentração, precisão superior.",
+    "5": "Ataque +5 → Perfurante → ultrapassa barreiras, causa dano grave.",
+    "6": "Ataque ×2 → Bombarda → força de demolição, devastação.",
+    "7": "Ataque ×3 → Aniquilador → sem escapatória, o fim."
+  },
+  "Defesa": {
+    "0": "Defesa ÷2 → Vulnerável → a defesa falha grosseiramente; exposto, despreparado, sem chance real de resistir.",
+    "1": "Defesa -5 → Frágil → estrutura ou preparo muito baixos; defesa precária, moral abalada, facilmente rompível.",
+    "2": "Defesa -2 → Lento / Exposto → mal posicionado, sobrecarregado ou atrapalhado; incapaz de reagir com eficiência.",
+    "3": "Defesa +0 → Defesa → o padrão; postura adequada, resistência média, o esperado para o confronto.",
+    "4": "Defesa +2 → Ágil / Duro → possui vantagem ativa; esquiva com agilidade ou resiste com dureza, criando dificuldade para o atacante.",
+    "5": "Defesa +5 → Reforçado / Treinado → defesa de excelência; estrutura reforçada ou treinamento superior, confere grande resistência.",
+    "6": "Defesa ×2 → Fortaleza / Manobrável → ápice defensivo; ou uma muralha impenetrável, ou uma evasiva perfeita e inatingível.",
+    "7": "Defesa ×3 → Imunidade / Superioridade → defesa absoluta; intocável, o ataque não alcança ou não faz efeito — o atacante está perdendo tempo."
+  }
+},
+    "precisao": {
+      "Vantagem": "⬆️ arredondamento para cima",
+      "Normal": "🔁 arredondamento normal",
+      "Desvantagem": "⬇️ arredondamento para baixo"
+    }
+  },
+  "unidades_blueprint": {
+    "descricao": "Uma unidade é composta de atributos comuns e 3 atributos que podem coexistir: transportador, supridor, armamento.",
+    "atributos_comuns": {
+      "id": "Único, auto incremento a cada nova unidade criada (1, 2, 3...).",
+      "nome": "Nome da unidade para compra. Ex: 'Caça A'.",
+      "imagem": "Arquivo físico ou URL para token.",
+      "skins" : "Futuro: array de imagem por cor.Ex: {'default': 'caca_a.png', 'verde': 'gripen.png', 'vermelho': 'mig-29.png' }",
+      "apelido": "Nome opcional, por cor. Ex: {'default': 'F-14 Tomcat', 'verde': 'Gripen', 'vermelho': 'Mig-29 Fulcrum' }",
+      "tipo": "Força Militar: ['exército','marinha','aeronáutica'] (espacial no futuro).",
+      "pacote":"Pacote de Expansão ao qual pertence como: ['default', 'guerra fria', 'FEB', 'canudos','WWII']",
+      "tropas": "Valor padrão: 10. Exceção: ronin com 1.",
+      "categoria": "Para modelagem de operador e alvo.",
+      "blindagem": "Para modelagem de operador e alvo.",
+      "fd_base": "Defesa base.",
+      "função": "Para modelagem de operador e alvo.",
+      "secundária": "Apenas descritivo. Ex: 'transporte', 'alpinista'.",
+      "dominios": "Onde a unidade pode operar.",
+      "restricoes_terreno": "Onde a unidade não opera.",
+      "custo": "Custo para compra.",
+      "movimento": "Casas no tabuleiro.",
+      "combustivel": "Autonomia máxima.",
+      "combustivelConsumidoPorRodada": "Ex: 0 para terrestre, 5 para aeronáutica.",
+      "especial": "Descrição livre.",
+      "qtdVezesEmbarque": "Ex: 1 para mísseis.",
+      "podeReabastecer": "True ou False.",
+      "podeRearmar": "True ou False.",
+      "podeSerReparado": "True ou False.",
+      "stealth": "True ou False: Unidades que são visiveis pelo jogador e apos atirar por uma rodada ficam visiveis"
+    },
+      "atributo_especial_armas": {
+      "carrega_armas": "True ou False.",
+      "armas": "Array com id, nome para debug, tipo (P, S, T, Q), alcance, munição."
+    },
+    "atributo_especial_transportador": {
+      "transportador": "Define como transportador.",
+      "vagasMaximas": "Quantas unidades carrega.",
+      "vagasTipo": "Critérios: por categoria, função, etc.",
+      "vagasRestrições": "Quem NÃO pode entrar.",
+      "embarqueLiberadoSeTransportadorEm": "Regras para autorizar embarque.",
+      "desembarqueLiberadoSeTransportadorEm": "Regras para autorizar desembarque."
+    },
+    "atributo_especial_supridor": {
+      "supridor": "Define como supridor.",
+      "limiteSuprimento": "Limite por rodada.",
+      "alvoSuprimento": "Para quem reabastece.",
+      "excecoes": "Quem NÃO recebe.",
+      "fornece": "O que fornece: ['combustivel', 'municao', etc].",
+      "estoqueSuprimento": "Capacidade máxima de suprimento."
+    }
+  },
+  "unidades_em_campo": {
+    "descricao": "Instância viva de uma unidade no jogo.",
+    "atributos": {
+      "id": "Auto incremento gerado na unidadeEmCampo.",
+      "idUnidade": "Vem do BluePrint. Evita lookup por nome.",
+      "nome": "Repetido apenas para debug.",
+      "cor": "Dono da unidade.",
+      "inverter": "Orientação visual.",
+      "visivel": "Determina se está no mapa.",
+      "jaAgiu": "Se já encerrou a ação nesta rodada.",
+      "visivelPara": "Controle de stealth dinâmico.",
+      "posicao": "Posição atual no tabuleiro.",
+      "inicioFixo": "Pivot para modo dirigir.",
+      "combustivelAtual": "Autonomia restante.",
+      "tropasAtual": "Efetivo atual."
+    },
+    "secoes_opcionais": {
+      "armas": "Array com idArma, nome para debug, municaoAtual.",
+      "unidadesTransportadas": "Array de ids de unidadesEmCampo transportadas.",
+      "suprimentosDisponiveis": "Estado atual do supridor: combustivel, municao, reparos."
+    }
+  },
+  "armas_blueprint": {
+    "descricao": "Uma arma é composta de atributos comuns que determinam sua força, alcance, alvos, comportamento visual e setups dinâmicos de combate.",
+    "atributos_comuns": {
+      "id": "Único, auto incremento a cada nova arma criada.",
+      "arma": "Nome da arma, usado como chave de identificação e exibição.",
+      "apelido": "Mapeamento opcional de apelidos por cor ou padrão. Ex: { 'default': 'M-16', 'verde': 'FN-FAL', 'vermelho': 'AK-47' }.",
+      "fa_base": "Força de ataque base da arma.",
+      "alcanceMin": "Alcance mínimo permitido para disparo.",
+      "alcanceMax": "Alcance máximo permitido para disparo.",
+      "força": "Classificação da força da arma: ['leve', 'media', 'pesada'].",
+      "alvos": "Lista de potenciais alvos, podendo incluir 'tipo' (exército, marinha, aeronáutica) ou 'categoria' (infantaria, helicóptero, navio etc.).",
+      "visual": {
+        "emoji": "Nome do arquivo ou ícone para representação visual. Ex: 'gun.png'.",
+        "cor": "Cor associada ao disparo no sistema visual.",
+        "modo": "Modo de disparo: ['reta', 'parabólica', 'torpedo', etc.]."
+      },
+      "dominio": "Lista dos domínios onde a arma pode atuar: ['ar', 'superfície', 'marinho'].",
+      "fa_fallback": "Setup padrão ofensivo usado quando não há regra específica para o operador. Ex: 'Impreciso'.",
+      "fd_fallback": "Setup padrão defensivo usado quando não há regra específica para o alvo. Ex: 'Defesa'."
+    },
+    "setupOperador": {
+      "descricao": "Regras específicas que modificam o setup ofensivo da arma com base na combinação de características do operador e do alvo.",
+      "estrutura": {
+        "operador": "Critérios de quem está operando a arma (ex: categoria: 'infantaria').",
+        "alvo": "Array de combinações de características do alvo e respectivos setups ofensivos. Ex: { categoria: 'infantaria', fa_setup: 'Ataque' }."
+      }
+    },
+    "setupAlvo": {
+      "descricao": "Regras específicas que modificam o setup defensivo com base na combinação de características do operador e do alvo.",
+      "estrutura": {
+        "operador": "Critérios de quem está operando a arma.",
+        "alvo": "Array de combinações de características do alvo e respectivos setups defensivos. Ex: { categoria: 'infantaria', fd_setup: 'Reforçado / Treino' }."
+      }
+    },
+    "especial": "Descrição livre, explicando a aplicação estratégica da arma, pontos fortes e fracos, e contexto de uso."
+  }
+}

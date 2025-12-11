@@ -1,0 +1,29 @@
+{
+  "construcoes": [],
+  "tiles": [
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","praia","montanha","praia","montanha","praia","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","praia","planicie","planicie","planicie","planicie","floresta","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","floresta","planicie","planicie","planicie","planicie","planicie","praia","mar"],
+    ["mar","praia","planicie","montanha","montanha","floresta","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","montanha","montanha","planicie","praia","mar"],
+    ["mar","praia","planicie","montanha","montanha","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","floresta","montanha","montanha","planicie","praia","mar"],
+    ["mar","praia","planicie","floresta","planicie","planicie","planicie","floresta","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","floresta","planicie","planicie","planicie","floresta","praia","mar"],
+    ["mar","praia","floresta","planicie","planicie","planicie","floresta","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","floresta","planicie","planicie","planicie","floresta","planicie","praia","mar"],
+    ["mar","praia","planicie","planicie","planicie","floresta","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","floresta","planicie","planicie","praia","mar"],
+    ["mar","praia","montanha","montanha","floresta","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","floresta","planicie","montanha","montanha","praia","mar"],
+    ["mar","praia","montanha","montanha","planicie","planicie","planicie","floresta","praia","mar","mar","mar","mar","praia","praia","praia","praia","mar","mar","mar","mar","praia","planicie","floresta","planicie","planicie","montanha","montanha","praia","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","floresta","floresta","floresta","montanha","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","montanha","floresta","floresta","floresta","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","montanha","montanha","planicie","planicie","planicie","floresta","planicie","praia","mar","mar","mar","mar","praia","praia","praia","praia","mar","mar","mar","mar","praia","planicie","planicie","planicie","planicie","floresta","montanha","montanha","mar"],
+    ["mar","montanha","montanha","planicie","planicie","floresta","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","floresta","planicie","montanha","montanha","mar"],
+    ["mar","praia","planicie","planicie","floresta","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","floresta","planicie","planicie","planicie","praia","mar"],
+    ["mar","praia","planicie","floresta","planicie","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","floresta","planicie","planicie","planicie","planicie","praia","mar"],
+    ["mar","praia","floresta","floresta","montanha","montanha","planicie","floresta","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","floresta","planicie","planicie","montanha","montanha","floresta","praia","mar"],
+    ["mar","praia","planicie","montanha","montanha","planicie","floresta","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","montanha","montanha","planicie","praia","mar"],
+    ["mar","praia","planicie","planicie","planicie","floresta","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","floresta","planicie","planicie","praia","mar"],
+    ["mar","praia","planicie","planicie","floresta","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","floresta","planicie","planicie","planicie","praia","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","praia","montanha","praia","montanha","praia","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"],
+    ["mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","praia","planicie","planicie","planicie","planicie","planicie","planicie","praia","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar","mar"]
+  ]
+}

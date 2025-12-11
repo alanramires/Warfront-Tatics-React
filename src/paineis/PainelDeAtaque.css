@@ -1,0 +1,60 @@
+.painel-ataque {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    background-color: #202020;
+    border: 2px solid #00ff88;
+    border-radius: 10px;
+    padding: 16px;
+    color: white;
+    z-index: 1000;
+    box-shadow: 0 0 12px rgba(0, 255, 136, 0.6);
+  }
+  
+  .painel-ataque h3 {
+    margin-top: 0;
+  }
+  
+  .painel-ataque button {
+    display: block;
+    margin: 4px 0;
+    padding: 6px 12px;
+    background-color: #2e2e2e;
+    border: 1px solid #00ff88;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+  
+  .painel-ataque button:hover {
+    background-color: #00ff88;
+    color: #000;
+  }
+  
+  .alvo-com-imagem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 6px 0;
+    padding: 4px 8px;
+    border: 1px solid lime;
+    border-radius: 4px;
+    background-color: black;
+    cursor: pointer;
+  }
+  
+  .container-mascara {
+    position: relative;
+    width: 40px;
+    height: 40px;
+  }
+  
+  .sprite-branco {
+    width: 40px;
+    height: 40px;
+    opacity: 0.1;
+  }
+  
+  .painel-ataque button:hover span {
+  color: inherit !important;
+}

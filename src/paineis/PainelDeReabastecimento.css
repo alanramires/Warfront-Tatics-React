@@ -1,0 +1,74 @@
+.painel-reabastecimento {
+  position: absolute;
+  background-color: rgba(17, 17, 17, 0.88);
+  border: 2px solid deepskyblue;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  width: 300px;
+  z-index: 200;
+  font-family: sans-serif;
+  font-size: 0.9em;
+  box-shadow: 0 0 10px deepskyblue;
+}
+
+.painel-reabastecimento p {
+  margin: 5px 0;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.unidade-reabastecer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px;
+  background-color: black;
+  color: deepskyblue;
+  border: 1px solid deepskyblue;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.unidade-reabastecer:hover {
+  background-color: deepskyblue;
+  color: black;
+  font-weight: bold;
+}
+
+.unidade-reabastecer img {
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  image-rendering: pixelated;
+  filter: brightness(1.2);
+  opacity: 0.85;
+}
+
+.botoes button {
+  background-color: black;
+  color: deepskyblue;
+  border: 1px solid deepskyblue;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botoes button:hover {
+  background-color: deepskyblue;
+  color: black;
+  font-weight: bold;
+}
+
+.botoes button:disabled {
+  background-color: #333;
+  color: #777;
+  border-color: #444;
+  cursor: not-allowed;
+}

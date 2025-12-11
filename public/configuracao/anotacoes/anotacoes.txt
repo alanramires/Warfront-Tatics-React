@@ -1,0 +1,53 @@
+unidadesEmCampo = lista de todas as unidades que vem do JSON do savegame e estão em campo
+unidades = lista de todas as unidades do JSON como modelo fixo de props
+unidade = apartir das unidades em campo, é o mapeamento uma a uma do que está em campo na hora de criar o componente com a figurinha colorida e tal
+unidadeSelecionada = uma "cópia"  da unidade em campo pelo id (pois 2 ou mais soldados em campo tem ids diferentes), nessa copia vem o "save" atual dele, localizacao atual, combustivel atual, municao atual, essas coisas.
+unidadeSelecionadaId = apenas o id, pra ir rapido nas funções
+unidadeModeloSelecionada = uma "copia" do objeto JSON da unidades (props fixas e imutáveis), apartir da unidadeSelecionada.
+
+
+
+a Fase 1 tá praticamente pronta (movimentação e combate) --> gastamos 1 mes certinho (comecei dia 8/4)
+a Fase 2 estamos bem adiantados (construções, compras, embarque/desembarque, conquista de territorios, reparos, reabastecimento/rearmamento, mover em Massa - esquadrilha para aeronautica, armada para marinha, teatro de operações para exércitos)
+a Fase 3 é prevista, tela de entrada com load, novo jogo, editores, creditos
+a Fase 4 eu quero mecher com IA e multiplayer
+a Fase 5 é mais meu sonho: pacote de expansao (novas unidades e terrenos), cenários (uma quantia enorme de dinheiro pra comprar tudo o que precisa e sobreviver depois)
+
+marcar estatistica.
+destruidoPor: {
+  unidadeId: 24,
+  rodada: 6,
+  tipo: 'ataque direto'
+}
+
+---------------
+Escala narrativa do ataque:
+rank→ mod→ descricao
+
+0→ /2 → Impreciso → o ataque falha grosseiramente.
+1→ -5 → Desbalanceado → tá fora de foco, mal posicionado.
+2→ -2 → Supressão → busca volume, não precisão.
+3→ +0 → Ataque → o padrão, a tentativa regular.
+4→ +2 → Mira → foco, concentração, precisão superior.
+5→ +5 → Perfurante → ultrapassa barreiras, causa dano grave.
+6→ x2 → Bombarda → força de demolição, devastação.
+7→ x3 → Aniquilador → sem escapatória, o fim.
+
+Escala narrativa da defesa:
+rank → mod → descrição
+
+0 → /2 → Vulnerável → a defesa falha grosseiramente; exposto, despreparado, sem chance real de resistir.
+1 → -5 → Frágil → estrutura ou preparo muito baixos; defesa precária, moral abalada, facilmente rompível.
+2 → -2 → Lento ou Exposto → mal posicionado, sobrecarregado ou atrapalhado; incapaz de reagir com eficiência.
+3 → +0 → Defesa → o padrão; postura adequada, resistência média, o esperado para o confronto.
+4 → +2 → Ágil ou Duro → possui vantagem ativa; esquiva com agilidade ou resiste com dureza, criando dificuldade para o atacante.
+5 → +5 → Reforçado ou Treinado → defesa de excelência; estrutura reforçada ou treinamento superior, confere grande resistência.
+6 → x2 → Fortaleza ou Manobrável → ápice defensivo; ou uma muralha impenetrável, ou uma evasiva perfeita e inatingível.
+7 → x3 → Imunidade ou Superioridade → defesa absoluta; intocável, o ataque não alcança ou não faz efeito — o atacante está perdendo tempo.
+
+Escala narrativa da precisão:
+rank → mod → descrição
+
+2 → ⬆️ → Vantagem → o ambiente favorece totalmente; posição elevada, cobertura ideal ou linha de tiro perfeita — o ataque é aprimorado pelas condições.
+1 → 🔁 → Normal → o ambiente não interfere; condições neutras, o ataque depende unicamente da habilidade e preparo da unidade.
+0 → ⬇️ → Desvantagem → o ambiente prejudica; obstrução, terreno instável ou má visibilidade — o ataque é dificultado pelas circunstâncias.

@@ -1,0 +1,28 @@
+Estado: neutro
+Estado: Selecionado
+	proposta: tira uma copia pra unidadeTemporaria, marca inicioFixo (pivo)
+
+Movimentando:
+	MoveuParado:  clicou em si mesmo ou apertou ENTER => abre o painel de açõesMovimento
+	MoveuAndando:  clicou dentro da area valido => abre o painel de açõesMovimento
+	Movimentando:  está andando dentro da area valida com a seta do teclado e, ao decidir onde ficar aperta ENTER => abre o painel de açõesMovimento
+	
+	* os calculos de movimento são feitos em relação ao pivo, mas vão atualizando passoApasso pq eu gosto de ver em tempo real os dados mudando
+
+Pós Movimento:
+	Tem alvos no alcance: => Painel de Ações Movimento com a Opção: "Mirar", "Mover", "Cancelar"
+	Não tem alvos no alcance:  => Painel de Ações Movimento com a Opção: "Mover", "Cancelar"
+	
+Mover:
+	Encerra o movimento, unidade recebe dados da temporaria com a diferença de combustivel e localização em relação ao pivo, marca jaAgiu:true
+	
+Mirar:
+	MirandoParado com lista de alvos se veio do MoveuParado
+	MirandoAndando com lista de alvos se veio do MoveuAndando ou Movimentando.
+	
+Atirar
+	AtirandoParado, alvo selecionado, pronto pra confirmar / cancelar
+	AtirandoAndando, alvo selecionado, pronto pra confirmar / cancelar
+	
+Combate
+	Animações e Calculos entram em cena, movimento encerrado, diferenca de combustivel e localização aplicada, marca jáAgiu:true

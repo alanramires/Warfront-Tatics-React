@@ -1,0 +1,78 @@
+{
+  "construcoes": [
+    {
+      "id": 1,
+      "construcao": "HQ",
+      "controladoPor": "verde",
+      "posicao": { "linha": 2, "coluna": 2 }
+    },
+    {
+      "id": 2,
+      "construcao": "Aeroporto",
+      "controladoPor": "verde",
+      "posicao": { "linha": 2, "coluna": 4 }
+    },
+    {
+      "id": 3,
+      "construcao": "Barracks",
+      "controladoPor": "verde",
+      "posicao": { "linha": 2, "coluna": 3 }
+    },
+    {
+      "id": 4,
+      "construcao": "Porto",
+      "controladoPor": "verde",
+      "posicao": { "linha": 2, "coluna": 1}
+    },
+    {
+      "id": 5,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "posicao": { "linha": 2, "coluna": 19}
+    },
+    {
+      "id": 6,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "posicao": { "linha": 3, "coluna": 19}
+    },
+    {
+      "id": 7,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "posicao": { "linha": 8, "coluna": 5}
+    },
+    {
+      "id": 8,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "posicao": { "linha": 8, "coluna": 6}
+    },
+    {
+      "id": 9,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "posicao": { "linha": 6, "coluna": 5}
+    },
+    {
+      "id": 10,
+      "construcao": "Cidade",
+      "controladoPor": "",
+      "posicao": { "linha": 9, "coluna": 10}
+    }
+  ],
+  "tiles": [    
+      ["mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar","mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar"],
+      ["mar", "praia", "praia", "praia", "praia", "praia", "praia", "praia", "praia","praia","praia", "mar", "mar", "mar", "mar", "mar", "mar", "praia", "praia", "praia", "mar", "mar"],
+      ["mar", "praia", "planicie", "planicie", "planicie", "planicie", "floresta", "planicie","planicie", "floresta", "planicie", "praia", "mar", "mar", "mar", "mar", "mar", "praia", "planicie", "planicie", "montanha", "mar"],
+      ["mar", "praia", "planicie", "floresta", "planicie", "planicie", "planicie", "floresta","planicie", "planicie", "planicie", "praia", "mar", "mar", "mar", "mar", "mar", "praia", "planicie", "planicie", "montanha", "mar"],
+      ["mar", "praia", "floresta", "floresta", "montanha", "montanha", "planicie", "floresta","planicie", "floresta", "planicie", "praia", "mar", "mar", "mar", "mar", "mar", "praia", "planicie", "planicie", "montanha", "mar"],
+      ["mar", "praia", "floresta", "floresta", "montanha", "montanha", "floresta", "planicie","planicie", "floresta", "planicie", "praia", "mar", "mar", "mar", "mar", "mar", "praia", "planicie", "planicie", "montanha", "mar"],
+      ["mar", "praia", "planicie", "floresta", "montanha", "montanha", "montanha", "planicie","planicie", "floresta", "planicie", "praia", "mar", "mar", "mar", "mar", "mar", "praia", "planicie", "planicie", "montanha", "mar"],
+      ["praia", "planicie", "planicie", "floresta", "montanha", "montanha", "montanha", "montanha","planicie", "floresta", "planicie", "praia", "praia", "praia", "praia", "praia", "mar", "praia", "planicie", "montanha", "mar", "mar"],
+      ["mar", "floresta", "planicie", "planicie", "montanha", "montanha", "montanha", "montanha", "praia", "praia", "praia", "planicie", "planicie", "planicie", "planicie", "planicie", "praia", "mar", "praia", "planicie", "montanha", "mar"],
+      ["mar", "praia", "praia", "praia", "montanha", "montanha", "montanha", "praia", "mar", "mar", "montanha", "montanha", "praia", "praia", "praia", "praia", "mar", "mar", "praia", "praia", "praia", "mar"],
+      ["mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar","mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar"],
+      ["mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar","mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar", "mar"]    
+  ]
+}

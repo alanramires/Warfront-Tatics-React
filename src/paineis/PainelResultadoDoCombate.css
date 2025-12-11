@@ -1,0 +1,126 @@
+.painel-combate {
+  position: fixed;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #222;
+  color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 12px #000;
+  z-index: 10000;
+  min-width: 280px;
+  font-family: sans-serif;
+}
+
+.painel-combate h3 {
+  margin-top: 0;
+  text-align: center;
+  font-size: 18px;
+}
+
+.painel-combate .linha {
+  margin-bottom: 6px;
+}
+
+.painel-combate button {
+  margin-top: 10px;
+  width: 100%;
+  padding: 6px;
+  background: #444;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.painel-combate button:hover {
+  background: #666;
+}
+
+.painel-combate hr {
+  border: none;
+  border-top: 1px solid #555;
+  margin: 10px 0;
+}
+
+.painel-combate pre {
+  font-size: 12px;
+  max-height: 200px;
+  overflow-y: auto;
+  background: #111;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.painel-resultado-combate {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(30, 30, 30, 0.95);
+  padding: 12px 16px;
+  border-radius: 12px;
+  min-width: 200px;
+  max-width: 480px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+  color: white;
+  font-family: sans-serif;
+  z-index: 9999;
+  text-align: left;
+}
+
+.painel-resultado-combate .linha {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+  font-size: 14px;
+}
+
+.painel-resultado-combate .botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.painel-resultado-combate button {
+  background-color: #444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.painel-resultado-combate button:hover {
+  background-color: #666;
+}
+
+.painel-resultado-combate details {
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.painel-resultado-combate pre {
+  font-size: 12px;
+  max-height: 200px;
+  overflow-y: auto;
+  background: #111;
+  padding: 10px;
+  border-radius: 6px;
+  margin-top: 6px;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.painel-resultado-combate details.log-expandido {
+  max-height: none;
+  overflow: visible;
+  padding: 0;
+  background: transparent;
+}
+

@@ -1,0 +1,46 @@
+.painel-dirigir {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #1c1c1c;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    border: 2px solid #444;
+    box-shadow: 0 0 10px #000;
+    z-index: 999;
+  }
+  
+  .painel-dirigir .titulo {
+    font-weight: bold;
+    margin-bottom: 8px;
+  }
+  
+  .painel-dirigir .botoes {
+    display: flex;
+    gap: 10px;
+  }
+  
+  /* Ícone lateral fixo */
+.painel-dirigir-icone {
+  flex-shrink: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding-top: 2px;
+}
+
+/* Bloco do conteúdo (título + botões) */
+.painel-dirigir-conteudo {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.painel-dirigir-lateral {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 12px;
+}

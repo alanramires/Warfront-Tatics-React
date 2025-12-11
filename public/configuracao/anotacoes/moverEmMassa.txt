@@ -1,0 +1,23 @@
+sabe o diferencial q eu quero e sonho muito com isso?
+MOVER EM MASSA! 
+ (voo de esquadrilha para aeronáutica, frota naval para marinha ou teatro de operações para exército)
+
+vamos supor vc tem várias areonaves q vc quer mover de uma vez , ai no seu painel vc escolhe Mover em Massa 
+
+ai abre um painel (ao estilo lista de alvos sei la, ainda ta nascendo) com "escolha o lider", se vc escolher uma unidade aérea, o menu se renomeia para "Esquadrilha", se vc escolher uma undade naval, vai pra "Frota", se for unidade no chão "Teatro de Operações")
+
+em seguida  escolha os participantes (ai vem filtrado pelo tipo escolhido, só aeronautica, so marinha etc..)
+
+e depois escolha a formação (abre uma tela com um pequeno mapa de raio 3 de hex perguntando onde está o lider, e onde vai ficar cada ala em posição relativa ao lider
+
+ai vc salva a formaçaõ e ela fica pronta pra mover em massa.
+
+e ai, claro, só vão mover as uniades q jaAgiu: false. mas vc pode incluir as jaAgiu:true na lista da formação. uma vez a formação pronta, vc clica no lider e anda com ele pra onde vc quiser e bingo. Todas as unidades da formação, de onde estiverem, do canto, abaixo do tabuleiro, a frente, perdidas etc vão tentar voar para suas formações designadas (no caso de equadrilha), seguindo o lider
+
+isso leva varios cliques pra configurar é verdade (ou talvez agente venha com algumas formações pre-prontas pa usar) mas imagine em um jogo escalado de 40 peças na mesa só do seu lado do tabuleiro, vc vai poder mover e organizar esquadrilhas mto rapido, economizando cliques!
+
+sem contar q isso só move em massa, as unidades ficam aguardando confirmar movimento, mirar, atiar normal... com os pontos de movimento restantes
+
+o que acha? no caso de unidades militares, como tem terrenos, elas vao tentar seguir da melhor maneira q conseguirem, mas navais e aéreos seria lindo ne? 
+
+o sistema aguenta? vamos só discutir sem códigos

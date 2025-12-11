@@ -1,0 +1,10 @@
+{
+  "construcoes": [   
+
+  ],
+  "tiles": [    
+      ["planicie", "planicie", "planicie"],
+      ["planicie", "planicie", "planicie"],
+      ["planicie", "planicie", "planicie"]
+  ]
+}

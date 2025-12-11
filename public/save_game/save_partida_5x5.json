@@ -1,0 +1,95 @@
+{
+  "mapa": "mapa_5x5.json",
+  "jogadores": [
+    {
+      "cor": "verde",
+      "dinheiro": 10656,
+      "rendaPorTurno": 1000,
+      "turnosJogados": 10,
+      "estiloIA": "neutro"
+    },
+    {
+      "cor": "amarelo",
+      "dinheiro": 9000,
+      "rendaPorTurno": 1000,
+      "turnosJogados": 9,
+      "estiloIA": "alternancia"
+    }
+  ],
+  "jogadorDaVez": "verde",
+  "unidades": [
+    {
+      "id": 2,
+      "idUnidade": 18,
+      "nome": "Chinook",
+      "movimento": 6,
+      "cor": "verde",
+      "inverter": false,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 3,
+        "coluna": 5
+      },
+      "combustivelAtual": 0,
+      "tropasAtual": 0,
+      "armasEmbarcadas": [
+        {
+          "idArma": 5,
+          "nome": "M60 Gun",
+          "municaoAtual": 8
+        }
+      ],
+      "unidadesTransportadas": [
+        1
+      ],
+      "explodindo": true
+    },
+    {
+      "id": 1,
+      "idUnidade": 1,
+      "nome": "Soldado",
+      "movimento": 3,
+      "cor": "verde",
+      "inverter": true,
+      "visivel": false,
+      "visivelPara": "todos",
+      "jaAgiu": false,
+      "posicao": {
+        "linha": 3,
+        "coluna": 5
+      },
+      "combustivelAtual": 81,
+      "tropasAtual": 0,
+      "armasEmbarcadas": [
+        {
+          "idArma": 1,
+          "nome": "Rifle",
+          "municaoAtual": 9
+        }
+      ],
+      "embarcadoEm": 2,
+      "explodindo": true
+    }
+  ],
+  "construcoes": [
+    {
+      "id": 3,
+      "idConstrucao": 2,
+      "idConstrucaoMapa": 3,
+      "construcao": "Cidade",
+      "posicao": {
+        "linha": 5,
+        "coluna": 12
+      },
+      "controladoPor": "verde",
+      "capturaAtual": 20,
+      "estoqueAtual": {
+        "galoes": 50,
+        "caixas": 50,
+        "pecas": 50
+      }
+    }
+  ]
+}

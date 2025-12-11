@@ -1,0 +1,637 @@
+﻿[
+    {
+        "id": 0, 
+        "arma": "Nenhuma",
+        "função":"nenhuma",
+        "apelido": [],
+        "fa_base": 0,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "dominio": [],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+            {    
+                "operador": {},
+                "alvo": []            
+            }
+        ]
+    },
+    {
+        "id": 1,
+        "arma": "Rifle",
+        "função": "anti infantaria",
+        "apelido": [{"default": "M-16"},{"verde": "FN-FAL"},{"vermelho": "AK-47"}],
+        "fa_base": 4,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [{"tipo": "exército"},{"categoria": "helicóptero"}],        
+        "dominio": ["ar","superfície"],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "infantaria"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino"  },
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Supressão" ,"setupDefensivoParaAlvo":"Defesa"},
+                { "categoria": "veículo", "blindagem": "leve", "setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "blindado","blindagem": "leve", "setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Ágil / Duro"} 
+            ]            
+        }
+        ],
+        "especial": "Rifle de assalto padrão da infantaria, eficaz contra outras tropas de infantaria e helicópteros de transporte."
+    },
+    {
+        "id": 2,
+        "arma": "Roof Gun",   
+        "função": "anti infantaria",
+        "apelido": [{"default":"metralhadora montada"}],   
+        "fa_base": 6,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [{"tipo": "exército"},{"categoria": "helicóptero"}],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "dominio": ["ar","superfície"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "veículo"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa"},                
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" }                
+            ]            
+        },
+        {    
+            "operador": {"categoria": "blindado","blindagem":"media"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável"  }                
+            ]            
+        },
+        {    
+            "operador": {"categoria": "blindado","blindagem":"pesada","função":"interceptador"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Frágil"},
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa" },                
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" }
+            ]            
+        },
+        {    
+            "operador": {"categoria": "blindado","blindagem":"pesada","função":"combatente"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Frágil"},
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa"  },                
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Lento \/ Exposto" }
+            ]            
+        }
+        ],
+        "especial": "Metralhadora montada em veículos, ideal para enfrentar infantaria e veículos leves, mas com eficácia reduzida contra blindagens médias e helicópteros."      
+    },
+    {
+        "id": 3,
+        "arma": "Tracer Gun",
+        "função": "arma secundária de caças",
+        "apelido": [{"default": "Vulcan"}],  
+        "fa_base": 6,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [{"tipo": "exército"},{"tipo": "aeronáutica"}],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "dominio": ["ar","superfície"],        
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Reforçado \/ Treino"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "caça"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "veiculo","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Supressão","setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino" }   
+            ]            
+        }
+        ],
+        "especial": "Metralhadora de aeronaves de ataque, imprecisa por natureza, utilizada mais para supressão ou desestabilização do inimigo do que para eliminações diretas, mas contra veículos leves mal protegidos, pode ser devastadora se o piloto alinhar bem o disparo."
+    },
+    {
+        "id": 4,
+        "arma": "Deck Gun",
+        "função": "anti aérea",
+        "apelido": [],  
+        "fa_base": 5,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [{"tipo": "exército"},{"tipo": "aeronáutica"},{"categoria": "navio"}],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "dominio": ["ar","superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "navio"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "veículo", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Mira","setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "helicóptero","função":"combatente","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino"},
+                { "categoria": "helicóptero","função":"transporte","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" }               
+            ]            
+        }
+        ],
+      "especial": "Canhão de navios, eficaz contra aeronaves próximas, mas menos preciso contra navios fortemente blindados."
+    },
+    {
+        "id": 5,
+        "arma": "M60 Gun",
+        "função": "anti infantaria",
+        "apelido": [],  
+        "preferencialContra": [{"categoria":"infantaria"}],
+        "fa_base": 6,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [{"tipo": "exército"},{"tipo": "aeronáutica"}],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "dominio": ["ar","superfície"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "helicóptero", "função":"combatente"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "veiculo","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "caça","setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Imunidade \/ Superioridade"},
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Imunidade \/ Superioridade"},
+                { "categoria": "helicóptero","função":"combatente","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "helicóptero","função":"transporte","setupDeAtaqueParaOperador": "Mira","setupDefensivoParaAlvo": "Defesa" }
+            ]            
+        },
+        {    
+            "operador": {"categoria": "helicóptero", "função":"transporte"},
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "veículo","setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "caça","setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Imunidade \/ Superioridade"},               
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Imunidade \/ Superioridade"},
+                { "categoria": "helicóptero","função": "transporte","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa" }
+            ]            
+        }    
+        ],
+        "especial": "Metralhadora padrão em helicópteros, eficiente contra infantaria e aeronaves leves, com mira aprimorada contra helicópteros de transporte."
+    },
+    {
+        "id": 6,
+        "arma": "Canhão 100mm",
+        "função": "anti veículo",
+        "apelido": [],  
+        "fa_base": 8,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "media",
+        "alvos": [{"categoria": "veículo"},{"categoria": "blindado"},{"categoria": "navio"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "reta"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado" },
+            "alvo": [                
+                { "categoria": "veículo", "setupDefensivoParaAlvo": "Lento \/ Exposto"},
+                { "categoria": "blindado", "blindagem":"pesada", "função":"interceptador", "setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "blindado", "blindagem":"pesada", "função":"combatente", "setupDefensivoParaAlvo": "Imunidade \/ Superioridade" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" }               
+            ]            
+        }        
+        ],
+        "especial": "Canhão leve de veículos, ideal contra veículos e navios menores, mas perde precisão contra embarcações e blindados maiores."
+
+    },
+    {
+        "id": 7,
+        "arma": "Canhão 105mm",
+        "função": "anti veículo",
+        "apelido": [],  
+        "fa_base": 9,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "pesada",
+        "alvos": [{"categoria": "veículo"},{"categoria": "blindado"},{"categoria": "navio"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "reta"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado"},
+            "alvo": [
+                { "categoria": "blindado", "função": "artilheiro", "setupDeAtaqueParaOperador": "Perfurante","setupDefensivoParaAlvo": "Defesa"},
+                { "categoria": "blindado", "blindagem":"media","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil"},
+                { "categoria": "blindado", "blindagem":"pesada", "função":"interceptador","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "blindado", "blindagem":"pesada", "função":"combatente","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Impreciso" ,"setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" }
+            ]            
+        }        
+        ],
+        "especial": "Canhão médio de veículos, balanceado para enfrentar blindados e navios, porém com menor precisão contra alvos navais pesados."
+
+    },
+    {
+        "id": 8,
+        "arma": "Canhão 110mm",
+        "função": "anti veículo",
+        "apelido": [],  
+        "fa_base": 10,
+        "alcanceMin": 1,
+        "alcanceMax": 3,
+        "força": "pesada",
+        "alvos": [{"categoria": "veículo"},{"categoria": "blindado"},{"categoria": "navio"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "reta"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado" },
+            "alvo": [           
+                { "categoria": "blindado", "blindagem":"media","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil"},
+                { "categoria": "blindado", "blindagem":"pesada", "função":"interceptador","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "blindado", "blindagem":"pesada", "função":"combatente","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "navio", "setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Reforçado \/ Treino" }
+            ]            
+        }        
+        ],
+        "especial": "Canhão pesado de veículos, com poder de fogo consistente, capaz de enfrentar qualquer blindado ou embarcação sem penalidades."
+
+    },
+    {
+        "id": 9,
+        "arma": "Projétil 115mm",
+        "função": "anti blindado",
+        "apelido": [],  
+        "fa_base": 8,
+        "alcanceMin": 2,
+        "alcanceMax": 3,
+        "força": "media",
+        "alvos": [{"tipo": "exército"},{"categoria": "navio"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "parábola"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado" },
+            "alvo": [
+                { "categoria": "infantaria", "setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },     
+                { "categoria": "blindado", "função":"artilheiro","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "blindado", "blindagem":"pesada","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino" }
+            ]            
+        }        
+        ],
+        "especial": "Projétil de artilharia leve, com dificuldades contra infantaria devido à dispersão, mas letal contra veículos e estruturas."
+    },
+    {
+        "id": 10,
+        "arma": "Projétil 150mm",
+        "função": "anti blindado",
+        "apelido": [],  
+        "fa_base": 9,
+        "alcanceMin": 3,
+        "alcanceMax": 5,
+        "força": "pesada",
+        "alvos": [{"tipo": "exército"},{"categoria": "navio"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "parábola"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado" },
+            "alvo": [
+                { "categoria": "infantaria", "setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "blindado", "blindagem":"media","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "blindado", "blindagem":"pesada", "função": "interceptador","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "blindado", "blindagem":"pesada", "função": "combatente","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "blindado", "função":"artilheiro","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino"}
+            ]            
+        }        
+        ],
+        "especial": "Projétil de artilharia média, com poder destrutivo elevado, mas menos preciso ao atacar tropas de infantaria."
+
+    },
+    {
+        "id": 11,
+        "arma": "Projétil 155mm",
+        "função": "anti blindado",
+        "apelido": [],  
+        "fa_base": 10,
+        "alcanceMin": 3,
+        "alcanceMax": 6,
+        "força": "pesada",
+        "alvos": [{"tipo": "exército"},{"categoria": "navio"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "parábola"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado" },
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "blindado", "blindagem":"media", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "blindado", "blindagem":"pesada","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "blindado", "blindagem":"pesada", "função":"artilheiro", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "navio", "setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Ágil \/ Duro" }
+            ]            
+        }        
+        ],
+        "especial": "Projétil de artilharia pesada, ideal para bombardeios de saturação, sem penalidades específicas."
+
+    },
+    {
+        "id": 12,
+        "arma": "Rockets",
+        "função": "anti veiculo e anti infantaria",
+        "apelido": [{"default":"foguetes"}],  
+        "fa_base": 8,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "alcanceOperador": [
+        {
+            "operador": { "categoria": "veículo" },
+            "alcanceMin": 2,
+            "alcanceMax": 3
+        }
+        ],
+        "força": "media",
+        "alvos": [{"tipo": "exército"},{"categoria": "navio"}],
+        "visual": {"emoji": "foguete.png","cor": "red","modo": "reta"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "veículo" },
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "blindado","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "blindado", "blindagem":"pesada","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Reforçado \/ Treino" }  
+            ]            
+        },
+        {
+            "operador": { "categoria": "helicóptero" },
+            "alvo": [
+                { "categoria": "infantaria","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" },   
+                { "categoria": "veículo","setupDeAtaqueParaOperador": "Perfurante","setupDefensivoParaAlvo": "Defesa" },   
+                { "categoria": "blindado", "blindagem":"leve","setupDeAtaqueParaOperador": "Mira","setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "blindado", "blindagem":"media","setupDeAtaqueParaOperador": "Mira","setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "blindado", "blindagem":"pesada","setupDeAtaqueParaOperador": "Mira","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "navio", "setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Reforçado \/ Treino" }
+            ]            
+        }
+        ],
+        "especial": "Sistema de foguetes montado em veículos e helicópteros, eficiente contra veículos, blindados leves e navios, mas perde precisão dependendo do operador e alvo."
+    },
+    {
+        "id": 13,
+        "arma": "Cruise",
+        "função": "anti blindado e navio",
+        "apelido": [{"default":"Míssil Otomat"}],  
+        "fa_base": 10,
+        "alcanceMin": 2,
+        "alcanceMax": 6,
+        "força": "pesada",
+        "alvos": [{"tipo": "exército"},{"tipo": "marinha"}],
+        "visual": {"emoji": "canhao.png","cor": "red","modo": "parábola"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "navio" },
+            "alvo": [
+                { "categoria": "infantaria", "setupDeAtaqueParaOperador": "Desbalanceado","setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "veículo", "setupDeAtaqueParaOperador": "Supressão", "setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "blindado", "blindagem":"media","setupDeAtaqueParaOperador": "Supressão", "setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "blindado", "blindagem":"pesada", "setupDeAtaqueParaOperador": "Supressão", "setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "submarino", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "navio","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Ágil \/ Duro" }
+            ]
+        }       
+        ],
+        
+        "especial": "Míssil de cruzeiro de longo alcance, eficaz contra alvos terrestres e marítimos, com trajetória previsível e força máxima."
+    },
+    {
+        "id": 14,
+        "arma": "Auto Gun",
+        "função": "anti aérea",
+        "apelido": [],  
+        "fa_base": 10,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "pesada",
+        "alvos": [{"tipo": "aeronáutica"}],
+        "visual": {"emoji": "gun.png","cor": "red","modo": "reta"},
+        "dominio": ["ar"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": {"categoria": "blindado" },
+            "alvo": [
+                { "categoria": "caça", "função": "interceptador","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "caça", "função": "superioridade aérea","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo":"Fortaleza \/ Manobrável" }
+            ]
+        }       
+        ],
+        "especial": "Sistema automático de defesa antiaérea, com alta cadência de tiro e eficiência padrão contra aeronaves."
+
+    },
+    {
+        "id": 15,
+        "arma": "Spartan",
+        "função": "anti aérea",
+        "apelido": [{"default":" Sea Sparrow"}],  
+        "fa_base": 9,
+        "alcanceMin": 2,
+        "alcanceMax": 5,
+        "força": "pesada",
+        "alvos": [{"tipo": "aeronáutica"}],
+        "visual": {"emoji": "foguete.png","cor": "red","modo": "parábola"},
+        "dominio": ["ar"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [        
+        {
+            "operador": {"categoria": "blindado" },
+            "alvo": [
+                { "categoria": "caça", "função": "superioridade aérea","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "caça", "função": "interceptador", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Ágil \/ Duro" },
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo":"Frágil" }
+            ]
+        },
+        {
+            "operador": {"categoria": "navio"},
+            "alvo": [
+                { "categoria": "caça", "função" :"superioridade aérea","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Reforçado \/ Treino" },
+                { "categoria": "caça", "função" :"interceptador","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Ágil \/ Duro" },                
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "helicóptero", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo":"Frágil" }
+
+            ]
+        }
+        ],
+        "especial": "Míssil antiaéreo especializado disparado de baterias anti-aereas ou porta-aviões, ideal para neutralizar caças e bombardeiros a longa distância."
+
+    },
+    {
+        "id": 16,
+        "arma": "Seeker",
+        "função": "anti aérea",
+        "apelido": [{"default":"AIM-9 Sidewinder"},{"verde":"piranha"},{"vermelho":"K-13 (AA-2 Atoll)"}],
+        "fa_base": 10,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "pesada",
+       "alvos": [{"tipo": "aeronáutica"}],
+       "visual": {"emoji": "missil.png","cor": "red","modo": "reta"},
+       "dominio": ["ar"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+            {
+            "operador": { "categoria": "caça", "função": "superioridade aérea" },
+            "alvo": [
+                { "categoria": "caça", "função": "superioridade aérea", "setupDeAtaqueParaOperador": "Impreciso", "setupDefensivoParaAlvo": "Reforçado \/ Treino"  },
+                { "categoria": "caça", "função": "interceptador","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+                { "categoria": "avião", "setupDeAtaqueParaOperador": "Mira", "setupDefensivoParaAlvo": "Frágil"  },
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" }
+            ]
+        },
+        {    
+            "operador": { "categoria": "caça", "função": "interceptador"},
+            "alvo": [
+                { "categoria": "caça", "função": "superioridade aérea","setupDeAtaqueParaOperador": "Impreciso","setupDefensivoParaAlvo": "Reforçado \/ Treino"},
+                { "categoria": "caça", "função": "interceptador","setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+                { "categoria": "avião", "setupDeAtaqueParaOperador": "Mira", "setupDefensivoParaAlvo": "Frágil"  },
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" }
+            ]            
+        }            
+        ],
+        "especial": "Míssil ar-ar de precisão, eficaz contra aeronaves em geral, mas menos preciso quando operado por caças leves ou médios contra caças de superioridade aérea."
+    },
+    {
+        "id": 17,
+        "arma": "Stinger",
+        "função": "anti aérea",
+        "apelido": [{"default":"FIM-92 Stinger"}],
+        "fa_base": 5,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "leve",
+        "alvos": [{"tipo": "aeronáutica"}],
+        "visual": {"emoji": "missil.png","cor": "red","modo": "reta"},
+        "dominio": ["ar"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": { "categoria": "infantaria"},
+            "alvo": [
+                { "categoria": "caça","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" },
+                { "categoria": "avião","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Fortaleza \/ Manobrável"},
+                { "categoria": "helicóptero","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Frágil" } 
+            ]            
+        }       
+        ],
+        "especial": "Míssil portátil de infantaria, projetado para derrubar aeronaves com confiabilidade moderada."
+    },
+    {
+        "id": 18,
+        "arma": "Torpedo",
+        "função": "anti navio",
+        "apelido": [],
+        "fa_base": 10,
+        "alcanceMin": 1,
+        "alcanceMax": 3,
+        "força": "pesada",
+        "alvos": [{"tipo": "marinha"}],
+        "visual": {"emoji": "torpedo.png","cor": "red","modo": "reta"},
+        "dominio": ["marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador": [
+        {    
+            "operador": { "categoria": "submarino"},
+            "alvo": [
+                {"categoria":"navio", "setupDeAtaqueParaOperador": "Mira","setupDefensivoParaAlvo": "Defesa"},
+                {"categoria":"submarino", "setupDeAtaqueParaOperador": "Desbalanceado", "setupDefensivoParaAlvo": "Ágil \/ Duro" }
+            ]
+        }       
+        ],
+        "especial": "Arma subaquática de destruição, letal contra embarcações, sendo a principal ameaça de submarinos e navios especializados."
+
+    },
+    {
+        "id": 19,
+        "arma": "LAW",
+        "função": "anti veículo",
+        "apelido": [{"default":"RPG"}],
+        "fa_base": 7,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "media",
+        "alvos": [{"tipo": "exército"},{"categoria": "navio"}],
+        "visual": {"emoji": "missil.png","cor": "red","modo": "reta"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Lento \/ Exposto"},
+        "setupOperador": [
+        {    
+            "operador": { "categoria": "infantaria"},
+            "alvo": [
+                { "categoria":"infantaria", "setupDeAtaqueParaOperador":"Supressão", "setupDefensivoParaAlvo":"Frágil"},
+                { "categoria": "blindado", "blindagem": "medio","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "blindado", "blindagem": "pesada","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Imunidade \/ Superioridade" },
+                { "categoria": "veículo","função": "apoio","setupDeAtaqueParaOperador": "Ataque", "setupDefensivoParaAlvo": "Defesa" },
+                { "categoria": "navio", "setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Fortaleza \/ Manobrável" } 
+            ]
+        }               
+        ],
+        "especial": "Lança-foguetes portátil, útil para eliminar veículos e embarcações pequenas, com boa mobilidade."
+
+    },
+    {
+        "id": 20,
+        "arma": "Tow II",
+        "função": "anti blindado",
+        "apelido": [{"default":"Míssil Tomahawk"}],
+        "fa_base": 9,
+        "alcanceMin": 1,
+        "alcanceMax": 1,
+        "força": "pesada",
+        "alvos": [{"tipo": "exército"},{"categoria": "navio"}],
+        "visual": {"emoji": "torpedo.png","cor": "red","modo": "reta"},
+        "dominio": ["superfície","marinho"],
+        "setupPadrao": {"setupDeAtaqueParaOperador": "Ataque","setupDefensivoParaAlvo": "Defesa"},
+        "setupOperador":[
+        {    
+            "operador": { "categoria": "avião"},
+            "alvo": [
+                { "categoria": "infantaria", "setupDeAtaqueParaOperador": "Desbalanceado","setupDefensivoParaAlvo":"Defesa"},
+                { "categoria": "blindado","blindagem": "leve", "setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Vulnerável" },
+                { "categoria": "blindado","blindagem": "media","setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Frágil"},
+                { "categoria": "blindado","blindagem": "pesada","setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "veículo","setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Lento \/ Exposto" },
+                { "categoria": "navio","função": "artilheiro","setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "navio","função": "combatente","setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Frágil" },
+                { "categoria": "navio","função": "transporte","setupDeAtaqueParaOperador":"Ataque", "setupDefensivoParaAlvo": "Lento \/ Exposto" }
+            ]
+        }                
+        ],
+        "especial": "Bombas guiado antitanque, extremamente preciso e potente, ideal para destruir blindados pesados e navios menores."
+    }
+]

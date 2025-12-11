@@ -1,0 +1,50 @@
+/* styles/tiro.css */
+
+/* Estilo de um tiro simples de rifle */
+.tiro-rifle {
+    position: absolute;
+    width: 4px;
+    height: 2px;
+    background: red;
+    animation: disparoRifle 0.4s linear forwards;
+    transform-origin: left center;
+    z-index: 10;
+  }
+  
+  @keyframes disparoRifle {
+    0% {
+      transform: translateX(0) scaleX(0);
+      opacity: 1;
+    }
+    50% {
+      transform: translateX(50px) scaleX(1);
+      opacity: 1;
+    }
+    100% {
+      transform: translateX(100px) scaleX(1);
+      opacity: 0;
+    }
+  }
+  
+  @keyframes voarReto {
+    0% {
+      opacity: 1;
+      transform: translate(0, 0);
+    }
+    100% {
+      opacity: 0.6;
+      /* O translate final é aplicado inline no style */
+    }
+  }
+  
+  @keyframes voarParabolico {
+    from {
+      offset-distance: 0%;
+      opacity: 1;
+    }
+    to {
+      offset-distance: 100%;
+      opacity: 0.9;
+    }
+  }
+  

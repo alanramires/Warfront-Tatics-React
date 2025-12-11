@@ -1,0 +1,45 @@
+.painel-criar-unidade {
+  background-color: rgba(0, 0, 0, 0.85);
+  border: 1px solid #00ff00;
+  border-radius: 8px;
+  padding: 10px;
+  z-index: 100;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 200px;
+}
+
+.painel-criar-unidade input {
+  background-color: black;
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  padding: 6px 10px;
+  font-size: 14px;
+  border-radius: 4px;
+}
+
+.painel-criar-unidade input::placeholder {
+  color: #00ff00;
+  opacity: 0.6;
+}
+
+.painel-criar-unidade input:focus {
+  outline: none;
+  border-color: #00ff00;
+}
+
+.botao-controle {
+  background-color: black;
+  border: 1px solid #00ff00;
+  color: #00ff00;
+  padding: 8px 12px;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+.botao-controle:hover {
+  background-color: #00ff00;
+  color: black;
+}

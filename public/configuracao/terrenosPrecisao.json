@@ -1,0 +1,146 @@
+[
+    {
+        "ID": 1,
+		"chave": "Favorável|Favorável",
+        "Atacante_Terreno_Categoria": "Favorável",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Favorável",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 2,
+		"chave": "Favorável|Melhorado",
+        "Atacante_Terreno_Categoria": "Favorável",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Melhorado",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 3,
+		"chave": "Favorável|Padrão",
+        "Atacante_Terreno_Categoria": "Favorável",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Padrão",
+        "Defensor_Precisao": "Desvantagem"
+            
+    },
+    {
+        "ID": 4,
+		"chave": "Favorável|Desfavorável",
+        "Atacante_Terreno_Categoria": "Favorável",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Desfavorável",
+        "Defensor_Precisao": "Desvantagem"
+            
+    },
+    {
+        "ID": 5,
+		"chave": "Melhorado|Favorável",
+        "Atacante_Terreno_Categoria": "Melhorado",
+        "Atacante_Precisao": "Normal",
+        "Defensor_Terreno_Categoria": "Favorável",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 6,
+		"chave": "Melhorado|Melhorado",
+        "Atacante_Terreno_Categoria": "Melhorado",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Melhorado",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 7,
+		"chave": "Melhorado|Padrão",
+        "Atacante_Terreno_Categoria": "Melhorado",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Padrão",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 8,
+		"chave": "Melhorado|Desfavorável",
+        "Atacante_Terreno_Categoria": "Melhorado",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Desfavorável",
+        "Defensor_Precisao": "Desvantagem"
+            
+    },
+    {
+        "ID": 9,
+		"chave": "Padrão|Favorável",
+        "Atacante_Terreno_Categoria": "Padrão",
+        "Atacante_Precisao": "Desvantagem",
+        "Defensor_Terreno_Categoria": "Favorável",
+        "Defensor_Precisao": "Vantagem"
+            
+    },
+    {
+        "ID": 10,
+		"chave": "Padrão|Melhorado",
+        "Atacante_Terreno_Categoria": "Padrão",
+        "Atacante_Precisao": "Normal",
+        "Defensor_Terreno_Categoria": "Melhorado",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 11,
+		"chave": "Padrão|Padrão",
+        "Atacante_Terreno_Categoria": "Padrão",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Padrão",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 12,
+		"chave": "Padrão|Desfavorável",
+        "Atacante_Terreno_Categoria": "Padrão",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Desfavorável",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 13,
+		"chave": "Desfavorável|Favorável",
+        "Atacante_Terreno_Categoria": "Desfavorável",
+        "Atacante_Precisao": "Desvantagem",
+        "Defensor_Terreno_Categoria": "Favorável",
+        "Defensor_Precisao": "Vantagem"
+            
+    },
+    {
+        "ID": 14,
+		"chave": "Desfavorável|Melhorado",
+        "Atacante_Terreno_Categoria": "Desfavorável",
+        "Atacante_Precisao": "Desvantagem",
+        "Defensor_Terreno_Categoria": "Melhorado",
+        "Defensor_Precisao": "Vantagem"
+            
+    },
+    {
+        "ID": 15,
+		"chave": "Desfavorável|Padrão",
+        "Atacante_Terreno_Categoria": "Desfavorável",
+        "Atacante_Precisao": "Normal",
+        "Defensor_Terreno_Categoria": "Padrão",
+        "Defensor_Precisao": "Normal"
+            
+    },
+    {
+        "ID": 16,
+		"chave": "Desfavorável|Desfavorável",
+        "Atacante_Terreno_Categoria": "Desfavorável",
+        "Atacante_Precisao": "Vantagem",
+        "Defensor_Terreno_Categoria": "Desfavorável",
+        "Defensor_Precisao": "Normal"
+            
+    }
+]

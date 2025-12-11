@@ -1,0 +1,39 @@
+.painel-construcao {
+  position: absolute;
+  background-color: rgba(17, 17, 17, 0.85); /* antes era #111 */
+  border: 2px solid limegreen;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  width: 260px;
+  z-index: 200;
+  font-family: sans-serif;
+  font-size: 0.9em;
+  box-shadow: 0 0 10px limegreen;
+  
+}
+  
+  .painel-construcao p {
+    margin: 5px 0;
+  }
+  
+  .painel-construcao .botoes {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+  }
+  
+  .painel-construcao button {
+    background-color: black;
+    color: limegreen;
+    border: 1px solid limegreen;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .painel-construcao button:hover {
+    background-color: limegreen;
+    color: black;
+  }
+  

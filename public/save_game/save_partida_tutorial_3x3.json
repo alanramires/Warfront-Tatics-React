@@ -1,0 +1,17 @@
+{
+  "mapa": "mapa_tutorial_3x3.json",
+  "jogadorDaVez": "verde",
+  "jogadores": [
+    {
+      "cor": "verde",
+      "dinheiro": 0,
+      "rendaPorTurno": 0,
+      "turnosJogados": 0,
+      "estiloIA": "neutro"
+    }
+  ],  
+  "unidades": [
+  ],
+  "construcoes": [
+  ]
+}

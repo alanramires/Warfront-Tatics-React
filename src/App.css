@@ -1,0 +1,64 @@
+body {
+  background: #1a1a1a;
+  color: white;
+  font-family: sans-serif;
+  padding: 20px;
+}
+
+.tabuleiro {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  background: #111;
+}
+
+.painel-dragavel {
+  cursor: move;
+  z-index: 500;
+}
+
+.layer-setas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200vw;
+  height: 200vh;
+  pointer-events: none;
+  overflow: visible !important;
+  z-index: 15; /* ou qualquer valor acima dos tiles e abaixo das unidades */
+}
+
+
+.unidade.explodindo {
+  animation: sumir 0.6s ease-out forwards;
+  z-index: 9999;
+}
+
+
+
+@keyframes mover {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.4);
+  }
+}
+
+
+
+@keyframes sumir {
+  0% {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.8);
+    filter: brightness(3);
+  }
+}
+

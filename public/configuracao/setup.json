@@ -1,0 +1,193 @@
+[
+    {
+        "id": 1,
+        "rank":3,
+        "modificador": "Defesa",
+        "tipo": "Defesa",
+        "efeito": "FD +0",
+        "tipo_calculo": "bonus",
+        "bonus": 0,
+        "icone": "🔰"
+    },
+    {
+        "id": 2,
+        "rank":0,
+        "modificador": "Vulnerável",
+        "tipo": "Defesa",
+        "efeito": "FD \/ 2  (min: 6)",
+        "tipo_calculo": "multiplicador",
+        "bonus": 0.5,
+        "icone": "🩸"
+    },
+    {
+        "id": 3,
+        "rank":1,
+        "modificador": "Frágil",
+        "tipo": "Defesa",
+        "efeito": "FD -5 (min: 6)",
+        "tipo_calculo": "bonus",
+        "bonus": -5,
+        "icone": "💥"
+
+    },
+    {
+        "id": 4,
+        "rank":2,
+        "modificador": "Lento \/ Exposto",
+        "tipo": "Defesa",
+        "efeito": "FD-2",
+        "tipo_calculo": "bonus",
+        "bonus": -2,
+        "icone": "➖"
+    },
+    {
+        "id": 5,
+        "rank":4,
+        "modificador": "Ágil \/ Duro",
+        "tipo": "Defesa",
+        "efeito": "FD+2",
+        "tipo_calculo": "bonus",
+        "bonus": 2,
+        "icone": "➕"
+    },
+    {
+        "id": 6,
+        "rank":5,
+        "modificador": "Reforçado \/ Treino",
+        "tipo": "Defesa",
+        "efeito": "FD +5",
+        "tipo_calculo": "bonus",
+        "bonus": 5,
+        "icone": "🧱"
+    },
+    {
+        "id": 7,
+        "rank":6,
+        "modificador": "Fortaleza \/ Manobrável",
+        "tipo": "Defesa",
+        "efeito": "FD x 2",
+        "tipo_calculo": "multiplicador",
+        "bonus": 2,
+        "icone": "🛡"
+    },
+    {
+        "id": 8,
+        "rank":7,
+        "modificador": "Imunidade \/ Superioridade",
+        "tipo": "Defesa",
+        "efeito": "FD x 3",
+        "tipo_calculo": "multiplicador",
+        "bonus": 3,
+        "icone": "🏰"
+    },
+    {
+        "id": 9,
+        "rank":3,
+        "modificador": "Ataque",
+        "tipo": "Ataque",
+        "efeito": "FA +0",
+        "tipo_calculo": "bonus",
+        "bonus": 0,
+        "icone": "⚔️"
+    },
+    {
+        "id": 10,
+        "rank":0,
+        "modificador": "Impreciso",
+        "tipo": "Ataque",
+        "efeito": "FA \/ 2",
+        "tipo_calculo": "multiplicador",
+        "bonus": 0.5,
+        "icone": "⚠️"
+    },
+    {
+        "id": 11,
+        "rank": 2,
+        "modificador": "Supressão",
+        "tipo": "Ataque",
+        "efeito": "FA -2",
+        "tipo_calculo": "bonus",
+        "bonus": -2,
+        "icone": "🔽"
+    },
+    {
+        "id": 12,
+        "rank": 4,
+        "modificador": "Mira",
+        "tipo": "Ataque",
+        "efeito": "FA +2",
+        "tipo_calculo": "bonus",
+        "bonus": 2,
+        "icone": "🎯"
+    },
+    {
+        "id": 13,
+        "rank": 6,
+        "modificador": "Bombarda",
+        "tipo": "Ataque",
+        "efeito": "FA x 2",
+        "tipo_calculo": "multiplicador",
+        "bonus": 2,
+        "icone": "💣"
+    },
+    {
+        "id": 14,
+        "rank": 2,
+        "modificador": "Vantagem",
+        "tipo": "Precisão",
+        "efeito": "V",
+        "tipo_calculo": "arredondamento para cima",
+        "bonus": 0,
+        "icone": "⬆️"
+    },
+    {
+        "id": 15,
+        "rank": 1,
+        "modificador": "Normal",
+        "tipo": "Precisão",
+        "efeito": "N",
+        "tipo_calculo": "arredondamento normal",
+        "bonus": 0,
+        "icone": "🔁"
+    },
+    {
+        "id": 16,
+        "rank": 0,
+        "modificador": "Desvantagem",
+        "tipo": "Precisão",
+        "efeito": "D",
+        "tipo_calculo": "arredondamento para baixo",
+        "bonus": 0,
+        "icone": "⬇️"
+    },
+        {
+        "id": 17,
+        "rank": 1,
+        "modificador": "Desbalanceado",
+        "tipo": "Ataque",
+        "efeito": "FA -5",
+        "tipo_calculo": "bonus",
+        "bonus": -5,
+        "icone": "⛓️‍💥"
+    },
+        {
+        "id": 12,
+        "rank": 5,
+        "modificador": "Perfurante",
+        "tipo": "Ataque",
+        "efeito": "FA +5",
+        "tipo_calculo": "bonus",
+        "bonus": 5,
+        "icone": "🗡️"
+    },
+    {
+        "id": 13,
+        "rank": 7,
+        "modificador": "Aniquilador",
+        "tipo": "Ataque",
+        "efeito": "FA x 3",
+        "tipo_calculo": "multiplicador",
+        "bonus": 3,
+        "icone": "☠️"
+    }
+]

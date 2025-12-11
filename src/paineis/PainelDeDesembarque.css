@@ -1,0 +1,122 @@
+.painel-embarque {
+  position: absolute;
+  background-color: rgba(17, 17, 17, 0.85);
+  border: 2px solid limegreen;
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  width: 300px;
+  z-index: 200;
+  font-family: sans-serif;
+  font-size: 0.9em;
+  box-shadow: 0 0 10px limegreen;
+}
+
+.painel-embarque p {
+  margin: 5px 0;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.unidade-desembarque {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px;
+  background-color: black;
+  color: limegreen;
+  border: 1px solid limegreen;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.unidade-desembarque:hover {
+  background-color: limegreen;
+  color: black;
+  font-weight: bold;
+}
+
+.unidade-desembarque img {
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  image-rendering: pixelated;
+  filter: brightness(1.2);
+  opacity: 0.85;
+}
+
+.hex-desembarque {
+  width: 100%;
+  padding: 6px;
+  margin-bottom: 5px;
+  background-color: black;
+  color: lime;
+  border: 1px solid lime;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.hex-desembarque:hover {
+  background-color: lime;
+  color: black;
+  font-weight: bold;
+}
+
+.hex-desembarque.ocupado {
+  background-color: #222;
+  color: #777;
+  border-color: #555;
+  cursor: not-allowed;
+}
+
+.icone-unidade {
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  mask-size: contain;
+  mask-repeat: no-repeat;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  background-color: white;
+  display: inline-block;
+}
+
+.botoes button {
+  background-color: black;
+  color: limegreen;
+  border: 1px solid limegreen;
+  padding: 5px 10px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.botoes button:hover {
+  background-color: limegreen;
+  color: black;
+  font-weight: bold;
+}
+
+.botoes button:disabled {
+  background-color: #333;
+  color: #777;
+  border-color: #444;
+  cursor: not-allowed;
+}
+
+.hex-desembarque.ocupado {
+  opacity: 0.3;
+  pointer-events: none;
+  background-color: #333 !important;
+  border-color: gray !important;
+  color: gray !important;
+}
+

@@ -1,0 +1,49 @@
+.painel-unidade {
+  background-color: rgba(0, 0, 0, 0.9);
+  padding: 10px;
+  font-size: 14px;
+  border-radius: 8px;
+  pointer-events: auto;
+  z-index: 100;
+  width: 160px; /* deixa padrão para encaixar tudo bonito */
+}
+
+.painel-unidade-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.1em;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.fechar {
+  cursor: pointer;
+  font-size: 1.2em;
+  margin-left: 8px;
+}
+
+.painel-unidade-corpo {
+  line-height: 1.2em;
+  margin-top: 8px;
+}
+
+.painel-unidade-corpo p {
+  margin: 3px 0;
+}
+
+.painel-unidade-corpo ul {
+  padding-left: 16px;
+  margin-top: 4px;
+}
+
+.painel-unidade-corpo li {
+  line-height: 1.3em;
+  margin-bottom: 4px;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  margin: 6px 0;
+}
